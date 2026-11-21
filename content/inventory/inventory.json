@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "summary": {
-    "generated_at_utc": "2026-11-21T14:19:47Z",
+    "generated_at_utc": "2026-11-21T14:28:39Z",
     "source_label": "anexos",
     "total_files": 166,
     "unique_resources": 130,
@@ -105,8 +105,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 15375,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 1. RELAXACIÓ. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 1. RELAXACIÓ. MICROBIT.pdf"
@@ -123,8 +124,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 4541242,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/TAULER.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/TAULER.pdf"
@@ -141,8 +143,9 @@
       "material": "beebot-bluebot",
       "course_hint": "1-primaria",
       "size_bytes": 1557693,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 1r Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 1r Trimestre.pdf",
@@ -160,8 +163,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 28366379,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tablero mart.psd",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tablero mart.psd"
@@ -178,8 +182,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 3901866,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 4.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 4.png"
@@ -196,8 +201,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 249389,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cofre buit.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cofre buit.jpg"
@@ -214,8 +220,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 194254,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/volcà 1.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/volcà 1.jpg"
@@ -232,8 +239,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 172474,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/clau pergamí.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/clau pergamí.jpg"
@@ -250,8 +258,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 1442231,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/mesos.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/mesos.pdf",
@@ -269,8 +278,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 264046,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/escorça arbre.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/escorça arbre.jpg"
@@ -287,8 +297,9 @@
       "material": "beebot-bluebot",
       "course_hint": "1-primaria",
       "size_bytes": 908714,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 2n Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 2n Trimestre.pdf",
@@ -306,8 +317,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 4858593,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 2n Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 2n Trimestre.pdf",
@@ -325,8 +337,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 252555,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/pergamí telescopi.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/pergamí telescopi.jpg"
@@ -343,8 +356,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 12897,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Instruccions Rescat a la neu.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Instruccions Rescat a la neu.docx"
@@ -362,7 +376,8 @@
       "course_hint": null,
       "size_bytes": 7007503,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/droneblocks-4-1-1.apk",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/droneblocks-4-1-1.apk"
@@ -379,8 +394,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 279647,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/nutrició.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/nutrició.pdf",
@@ -398,8 +414,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 34625238,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/estacions.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/estacions.pdf",
@@ -417,8 +434,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 14892,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 3. DETECTOR DE SOROLL. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 3. DETECTOR DE SOROLL. MICROBIT.pdf"
@@ -436,7 +454,8 @@
       "course_hint": null,
       "size_bytes": 69,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/MUSICA de TENSION [ SIN COPYRIGHT ] para tu Streaming - YouTube.url",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/MUSICA de TENSION [ SIN COPYRIGHT ] para tu Streaming - YouTube.url"
@@ -453,8 +472,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 28946673,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tauler mart.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tauler mart.pdf"
@@ -471,8 +491,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 86859,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/remolí.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/remolí.png"
@@ -489,8 +510,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 16764,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 6. LLUM. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 6. LLUM. MICROBIT.pdf"
@@ -507,8 +529,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 258570,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/crater.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/crater.jpg"
@@ -525,8 +548,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 9111912,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/carta robot.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/carta robot.pdf"
@@ -543,8 +567,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 15420,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 5. TEMPERATURA. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 5. TEMPERATURA. MICROBIT.pdf"
@@ -561,8 +586,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 19550026,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/revers cartes mart.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/revers cartes mart.pdf"
@@ -579,8 +605,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 66709,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-10.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-10.png"
@@ -597,8 +624,9 @@
       "material": "makey-makey",
       "course_hint": null,
       "size_bytes": 1110280,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 1 - MEU MEU.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 1 - MEU MEU.pdf"
@@ -615,8 +643,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 13735118,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/tauler rens.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/tauler rens.pdf"
@@ -633,8 +662,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 416106,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/fitxes tauler submari.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/fitxes tauler submari.pdf"
@@ -651,8 +681,9 @@
       "material": "makey-makey",
       "course_hint": null,
       "size_bytes": 1120756,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 3 - PIANO.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 3 - PIANO.pdf"
@@ -669,8 +700,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 768702,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis.pdf",
@@ -688,8 +720,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 18466,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/elements.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/elements.png"
@@ -706,8 +739,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 132971,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sumes.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sumes.pdf",
@@ -725,8 +759,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 3829443,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 3.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 3.png"
@@ -744,7 +779,8 @@
       "course_hint": "2-primaria",
       "size_bytes": 923587,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/guia referencia.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/guia referencia.pdf",
@@ -762,8 +798,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 21864543,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/flors (2).pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/flors (2).pdf",
@@ -781,8 +818,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 287088,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cofre.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cofre.jpg"
@@ -799,8 +837,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 9214986,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/Mapa Illa Arcana.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/Mapa Illa Arcana.pdf"
@@ -817,8 +856,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 19222740,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/MONEDES.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/MONEDES.pdf",
@@ -837,7 +877,8 @@
       "course_hint": null,
       "size_bytes": 69,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/Grito de alíen - YouTube.url",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/Grito de alíen - YouTube.url"
@@ -855,7 +896,8 @@
       "course_hint": null,
       "size_bytes": 69,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/Apollo 11 Launch - YouTube.url",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/àudios mart/Apollo 11 Launch - YouTube.url"
@@ -872,8 +914,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 3704227,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 1.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 1.png"
@@ -890,8 +933,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67853,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x3.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x3.png"
@@ -908,8 +952,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 94585,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sentits.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sentits.pdf",
@@ -927,8 +972,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 69986,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/esquerra.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/esquerra.png"
@@ -945,8 +991,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 51314,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 2.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 2.png"
@@ -963,8 +1010,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 58985,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/submarí.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/submarí.png"
@@ -981,8 +1029,9 @@
       "material": "beebot-bluebot",
       "course_hint": "1-primaria",
       "size_bytes": 5983163,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 3r Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 3r Trimestre.pdf",
@@ -1000,8 +1049,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 50703,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/jardiner.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/jardiner.jpg",
@@ -1019,8 +1069,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 726255,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/combinacio.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/combinacio.png"
@@ -1038,7 +1089,8 @@
       "course_hint": "2-primaria",
       "size_bytes": 7953056,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/scratchjr-bloques.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/scratchjr-bloques.pdf",
@@ -1056,8 +1108,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 41960,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/modista.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/modista.jpg",
@@ -1075,8 +1128,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 582637561,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/so ambiental submarí.m4a",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/so ambiental submarí.m4a"
@@ -1093,8 +1147,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 66638,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-50.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-50.png"
@@ -1111,8 +1166,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 30409,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mecànic.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mecànic.jpg",
@@ -1130,8 +1186,9 @@
       "material": "makey-makey",
       "course_hint": null,
       "size_bytes": 474864,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/exercicis makey makey.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/exercicis makey makey.pdf"
@@ -1148,8 +1205,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 32049,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/manya.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/manya.jpg",
@@ -1167,8 +1225,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 49763,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 1.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 1.png"
@@ -1185,8 +1244,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 12594,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/Instruccions Aventura submarina.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/Instruccions Aventura submarina.docx"
@@ -1203,8 +1263,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 37980852,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/reciclatge.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/reciclatge.pdf",
@@ -1222,8 +1283,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67069,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/20.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/20.png"
@@ -1240,8 +1302,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 13268,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Instruccions Laboratori.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Instruccions Laboratori.docx"
@@ -1258,8 +1321,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 79946,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/nave.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/nave.png"
@@ -1276,8 +1340,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 58426,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/tauró.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/tauró.png"
@@ -1294,8 +1359,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67568,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x2.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x2.png"
@@ -1312,8 +1378,9 @@
       "material": "beebot-bluebot",
       "course_hint": "1-primaria",
       "size_bytes": 1228264,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 1r Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 1r Trimestre.pdf",
@@ -1331,8 +1398,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 32864,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mestra.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mestra.jpg",
@@ -1350,8 +1418,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 237188,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/missatge pedra.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/missatge pedra.jpg"
@@ -1368,8 +1437,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 37202,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/dependenta.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/dependenta.jpg",
@@ -1387,8 +1457,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 1952594,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Introducció Telenotícies.mp4",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Introducció Telenotícies.mp4"
@@ -1405,8 +1476,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 34652,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/carter.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/carter.jpg",
@@ -1424,8 +1496,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 31050,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/perruquera.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/perruquera.jpg",
@@ -1443,8 +1516,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 119428,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/base recarga.jpeg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/base recarga.jpeg"
@@ -1461,8 +1535,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 185584,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/Telegrama.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/Telegrama.jpg"
@@ -1479,8 +1554,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 48700,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/10 en 10.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/10 en 10.pdf",
@@ -1498,8 +1574,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 28192892,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/cartes rens.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/cartes rens.pdf"
@@ -1516,8 +1593,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 68540,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/dreta.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/dreta.png"
@@ -1534,8 +1612,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 3663957,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/cova 2.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/cova 2.png"
@@ -1552,8 +1631,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 107966302,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/carta i imatges joc.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/carta i imatges joc.pdf"
@@ -1570,8 +1650,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 423028,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 3r Trimestre.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 3r Trimestre.pdf",
@@ -1589,8 +1670,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 15303,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 4. PODÒMETRE. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 4. PODÒMETRE. MICROBIT.pdf"
@@ -1607,8 +1689,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 4088337,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tauler mart.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tauler mart.png"
@@ -1625,8 +1708,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 1201267,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/anunci emergència.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/anunci emergència.pdf"
@@ -1643,8 +1727,9 @@
       "material": "microbit",
       "course_hint": null,
       "size_bytes": 15730,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 2. JOC DE VELOCITAT. MICROBIT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MICROBIT/REPTE 2. JOC DE VELOCITAT. MICROBIT.pdf"
@@ -1661,8 +1746,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67462,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x4.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x4.png"
@@ -1679,8 +1765,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 17727,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Solució repte Rens.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/4 - RESCAT A LA NEU/Solució repte Rens.docx"
@@ -1698,7 +1785,8 @@
       "course_hint": null,
       "size_bytes": 69,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Laboratorio Sonidos Ambiente de Estudio - YouTube.url",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Laboratorio Sonidos Ambiente de Estudio - YouTube.url"
@@ -1715,8 +1803,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 1437667,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/piranya.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/piranya.png"
@@ -1733,8 +1822,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 960565,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/geometria.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/geometria.pdf",
@@ -1752,8 +1842,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 14029,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/Instruccions MART.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/Instruccions MART.docx"
@@ -1770,8 +1861,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 253699,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/Taula periòdica.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/imatges laboratori/Taula periòdica.jpg"
@@ -1789,7 +1881,8 @@
       "course_hint": "2-primaria",
       "size_bytes": 3583735,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/Targetes-Scratch-Jr-Eduteka.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/scratchjr/Targetes-Scratch-Jr-Eduteka.pdf",
@@ -1807,8 +1900,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 154592,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/platja.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/platja.jpg"
@@ -1825,8 +1919,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 56707,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/números 1 al 20.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/números 1 al 20.pdf",
@@ -1844,8 +1939,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 140019,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solucio laberints submari.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solucio laberints submari.pdf"
@@ -1862,8 +1958,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 500081,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/FITXES TAULER MART.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/FITXES TAULER MART.pdf"
@@ -1880,8 +1977,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 78077,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/nau.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/nau.png"
@@ -1898,8 +1996,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 28985,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/REPTE DRON.docx",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/REPTE DRON.docx"
@@ -1916,8 +2015,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 48038,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mariner.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mariner.jpg",
@@ -1935,8 +2035,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 858351,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/cartes mart.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/cartes mart.pdf"
@@ -1953,8 +2054,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 184650,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/ràdio.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/ràdio.jpg"
@@ -1971,8 +2073,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 3801522,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 2.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/tauler 2.png"
@@ -1989,8 +2092,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67081,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/50.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/50.png"
@@ -2007,8 +2111,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 281752,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/porta ruïnes jeroglífic palmera.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/enigmes trobats/porta ruïnes jeroglífic palmera.jpg"
@@ -2025,8 +2130,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67031,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/10m.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/10m.png"
@@ -2043,8 +2149,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 5020644,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/cova.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/taulers/cova.png"
@@ -2061,8 +2168,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 78825,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 4.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 4.png"
@@ -2079,8 +2187,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 66668,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-20.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/-20.png"
@@ -2097,8 +2206,9 @@
       "material": "makey-makey",
       "course_hint": null,
       "size_bytes": 1116940,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 4 - LÀMINA INTERACTIVA.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 4 - LÀMINA INTERACTIVA.pdf"
@@ -2115,8 +2225,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 213189,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/estàtua.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/estàtua.jpg"
@@ -2134,7 +2245,8 @@
       "course_hint": null,
       "size_bytes": 69,
       "ownership_status": "external-known",
-      "license_status": "review-required",
+      "license_status": "link-only",
+      "license": null,
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Efecto de sonido de explosión - YouTube.url",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Efecto de sonido de explosión - YouTube.url"
@@ -2151,8 +2263,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 58288,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/cau taurons.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/cau taurons.png"
@@ -2169,8 +2282,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 66814,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x10.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x10.png"
@@ -2187,8 +2301,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 482572,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/dies.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/dies.pdf",
@@ -2206,8 +2321,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 195459,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/muntanyes.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/muntanyes.jpg"
@@ -2224,8 +2340,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 57142,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/kraken.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/perills/kraken.png"
@@ -2242,8 +2359,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 4613612,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/vertebratsinvertebrats.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/vertebratsinvertebrats.pdf",
@@ -2261,8 +2379,9 @@
       "material": "dron",
       "course_hint": null,
       "size_bytes": 446088,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cascada.webp",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/DRON/possibles amagatalls tresor/cascada.webp"
@@ -2279,8 +2398,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 63020,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/SALT.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/SALT.png"
@@ -2297,8 +2417,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 18158958,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/PLANETES.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/PLANETES.pdf",
@@ -2316,8 +2437,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 214032,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/volcà.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/volcà.jpg"
@@ -2334,8 +2456,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 266264,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis2.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis2.pdf",
@@ -2353,8 +2476,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 67547,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x5.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/x5.png"
@@ -2371,8 +2495,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 149223,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tempesta sorra.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/tempesta sorra.jpg"
@@ -2389,8 +2514,9 @@
       "material": "makey-makey",
       "course_hint": null,
       "size_bytes": 1169537,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 2 - LABERINT.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/MAKEY MAKEY/REPTE 2 - LABERINT.pdf"
@@ -2407,8 +2533,9 @@
       "material": "beebot-bluebot",
       "course_hint": "2-primaria",
       "size_bytes": 29500,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/forner.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/forner.jpg",
@@ -2426,8 +2553,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 66629,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 3.png",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/1 - AVENTURA SUBMARINA/imatges submari/solució laberints/solució laberint 3.png"
@@ -2444,8 +2572,9 @@
       "material": "beebot-bluebot",
       "course_hint": null,
       "size_bytes": 133354,
-      "ownership_status": "review-required",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sumes i restes 100.pdf",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/BEEBOT/targetes beebot/sumes i restes 100.pdf",
@@ -2463,8 +2592,9 @@
       "material": "roboreptes",
       "course_hint": null,
       "size_bytes": 524941,
-      "ownership_status": "own-likely",
-      "license_status": "review-required",
+      "ownership_status": "own-confirmed",
+      "license_status": "confirmed",
+      "license": "CC BY-NC-SA 4.0",
       "canonical_location": "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/revers targetes.jpg",
       "locations": [
         "MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ANNEX - MATERIALS ROBOSTEAM/ROBOREPTES/2 - MISSIÓ TORNAR DE MART/imatges mart/revers targetes.jpg"

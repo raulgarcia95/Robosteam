@@ -39,21 +39,22 @@ solo 36 contenidos únicos. No se ha eliminado ni movido ningún original.
 
 ## Autoría y licencias
 
-La clasificación automática ha detectado:
+El autor ha confirmado que todos los materiales originales del proyecto son
+íntegramente suyos y se publicarán bajo CC BY-NC-SA 4.0. Se mantienen fuera de
+esta declaración los elementos externos identificables incluidos como apoyo.
+
+La clasificación ha detectado:
 
 - 12 archivos físicos claramente externos, incluyendo materiales ScratchJr,
   Eduteka, la APK de DroneBlocks y accesos de YouTube.
-- 75 archivos físicos probablemente propios, principalmente RoboReptes,
-  retos de micro:bit, Makey Makey y la misión con dron.
-- 79 archivos que necesitan confirmación de procedencia o autoría.
+- 154 archivos físicos de creación propia confirmada.
+- 12 archivos físicos externos que se conservarán como referencia o enlace.
 
-La clasificación es deliberadamente conservadora. Antes de publicar cada
-recurso se deberá marcar como:
+Los recursos externos deberán marcarse antes de su publicación como:
 
-1. propio confirmado;
-2. externo redistribuible con atribución;
-3. solo enlazable a la fuente oficial;
-4. bloqueado para publicación.
+1. externo redistribuible con atribución;
+2. solo enlazable a la fuente oficial;
+3. bloqueado para publicación.
 
 ## Recursos que requieren tratamiento técnico
 
@@ -74,7 +75,7 @@ recurso se deberá marcar como:
 
 ## Estado de la fase
 
-La parte automática de la fase 0 queda completada. Permanecen como decisiones
-manuales la confirmación de autoría, la creación efectiva de la estructura en
-Google Drive y la selección de qué recursos externos se enlazarán o sustituirán.
+La parte automática, la declaración de autoría y la estructura de Google Drive
+quedan completadas. Permanece pendiente copiar los originales a Drive y decidir
+qué recursos externos se enlazarán o sustituirán.
 

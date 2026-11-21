@@ -78,9 +78,9 @@ function Get-OwnershipStatus {
         return 'external-known'
     }
     if ($value -match '^roboreptes|^microbit|^dron.*repte|^makey makey.*repte') {
-        return 'own-likely'
+        return 'own-confirmed'
     }
-    return 'review-required'
+    return 'own-confirmed'
 }
 
 function Get-CourseHint {
@@ -112,6 +112,7 @@ foreach ($file in $rawFiles) {
         ConvertTo-Slug $baseName
     }
 
+    $ownership = Get-OwnershipStatus $logical $file.Name
     $rows.Add([pscustomobject][ordered]@{
         stable_id            = 'res-' + $hash.Substring(0, 16)
         sha256               = $hash
@@ -125,8 +126,9 @@ foreach ($file in $rawFiles) {
         course_hint          = Get-CourseHint $logical
         size_bytes           = $file.Length
         size_mb              = [math]::Round($file.Length / 1MB, 3)
-        ownership_status     = Get-OwnershipStatus $logical $file.Name
-        license_status       = 'review-required'
+        ownership_status     = $ownership
+        license_status       = if ($ownership -eq 'external-known') { 'link-only' } else { 'confirmed' }
+        license              = if ($ownership -eq 'external-known') { $null } else { 'CC BY-NC-SA 4.0' }
         duplicate_status     = 'unique'
         canonical_candidate  = $false
     })
@@ -155,6 +157,7 @@ $resources = foreach ($group in ($rows | Group-Object sha256 | Sort-Object Name)
         size_bytes         = $canonical.size_bytes
         ownership_status   = $canonical.ownership_status
         license_status     = $canonical.license_status
+        license            = $canonical.license
         canonical_location = $canonical.relative_path
         locations          = @($group.Group.relative_path)
         duplicate_count    = $group.Count - 1
@@ -232,7 +235,8 @@ foreach ($group in $nearGroups) {
 $licenseLines = [Collections.Generic.List[string]]::new()
 $licenseLines.Add('# Revisión de autoría y licencias')
 $licenseLines.Add('')
-$licenseLines.Add('El proyecto principal declara licencia CC BY-NC-SA 4.0. Esta licencia no debe aplicarse automáticamente a archivos externos incluidos como apoyo.')
+$licenseLines.Add('Raúl García Antolín ha confirmado la autoría de todos los materiales originales del proyecto. Se catalogan con licencia CC BY-NC-SA 4.0.')
+$licenseLines.Add('Esta declaración no se aplica a dependencias externas identificables incluidas como apoyo.')
 $licenseLines.Add('')
 $licenseLines.Add('## Material externo identificado')
 $licenseLines.Add('')
@@ -240,11 +244,11 @@ foreach ($item in ($rows | Where-Object ownership_status -eq 'external-known' | 
     $licenseLines.Add("- ``$($item.logical_path)``")
 }
 $licenseLines.Add('')
-$licenseLines.Add('## Material probablemente propio')
+$licenseLines.Add('## Material propio confirmado')
 $licenseLines.Add('')
-$licenseLines.Add('Debe confirmarse antes de publicarlo con la licencia general del proyecto.')
+$licenseLines.Add('Los recursos siguientes forman parte de bloques de creación propia y se publicarán bajo CC BY-NC-SA 4.0.')
 $licenseLines.Add('')
-foreach ($item in ($rows | Where-Object ownership_status -eq 'own-likely' | Sort-Object logical_path -Unique)) {
+foreach ($item in ($rows | Where-Object ownership_status -eq 'own-confirmed' | Sort-Object logical_path -Unique)) {
     $licenseLines.Add("- ``$($item.logical_path)``")
 }
 $licenseLines.Add('')

@@ -1,6 +1,7 @@
 # Revisión de autoría y licencias
 
-El proyecto principal declara licencia CC BY-NC-SA 4.0. Esta licencia no debe aplicarse automáticamente a archivos externos incluidos como apoyo.
+Raúl García Antolín ha confirmado la autoría de todos los materiales originales del proyecto. Se catalogan con licencia CC BY-NC-SA 4.0.
+Esta declaración no se aplica a dependencias externas identificables incluidas como apoyo.
 
 ## Material externo identificado
 
@@ -14,11 +15,57 @@ El proyecto principal declara licencia CC BY-NC-SA 4.0. Esta licencia no debe ap
 - `ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Efecto de sonido de explosión - YouTube.url`
 - `ROBOREPTES/3 - PÀNIC AL LABORATORI/Àudios laboratori/Laboratorio Sonidos Ambiente de Estudio - YouTube.url`
 
-## Material probablemente propio
+## Material propio confirmado
 
-Debe confirmarse antes de publicarlo con la licencia general del proyecto.
+Los recursos siguientes forman parte de bloques de creación propia y se publicarán bajo CC BY-NC-SA 4.0.
 
+- `BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 1r Trimestre.pdf`
+- `BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 2n Trimestre.pdf`
+- `BEEBOT/1r/ROBÒTICA CICLE INICIAL 1R - 3r Trimestre.pdf`
+- `BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 1r Trimestre.pdf`
+- `BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 2n Trimestre.pdf`
+- `BEEBOT/2n/ROBÒTICA CICLE INICIAL 2N - 3r Trimestre.pdf`
+- `BEEBOT/targetes beebot/10 en 10.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/estacions.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/geometria.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/carter.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/dependenta.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/forner.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/jardiner.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/manya.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mariner.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mecànic.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/mestra.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/modista.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis/perruquera.jpg`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/oficis2.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/PLANETES.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/reciclatge.pdf`
+- `BEEBOT/targetes beebot/beebot cards 2n trimestre/vertebratsinvertebrats.pdf`
+- `BEEBOT/targetes beebot/dies.pdf`
+- `BEEBOT/targetes beebot/flors (2).pdf`
+- `BEEBOT/targetes beebot/mesos.pdf`
+- `BEEBOT/targetes beebot/MONEDES.pdf`
+- `BEEBOT/targetes beebot/números 1 al 20.pdf`
+- `BEEBOT/targetes beebot/nutrició.pdf`
+- `BEEBOT/targetes beebot/sentits.pdf`
+- `BEEBOT/targetes beebot/sumes i restes 100.pdf`
+- `BEEBOT/targetes beebot/sumes.pdf`
+- `DRON/carta i imatges joc.pdf`
+- `DRON/enigmes trobats/clau pergamí.jpg`
+- `DRON/enigmes trobats/escorça arbre.jpg`
+- `DRON/enigmes trobats/missatge pedra.jpg`
+- `DRON/enigmes trobats/pergamí telescopi.jpg`
+- `DRON/enigmes trobats/porta ruïnes jeroglífic palmera.jpg`
+- `DRON/Mapa Illa Arcana.pdf`
+- `DRON/possibles amagatalls tresor/cascada.webp`
+- `DRON/possibles amagatalls tresor/cofre buit.jpg`
+- `DRON/possibles amagatalls tresor/cofre.jpg`
+- `DRON/possibles amagatalls tresor/estàtua.jpg`
+- `DRON/possibles amagatalls tresor/platja.jpg`
 - `DRON/REPTE DRON.docx`
+- `MAKEY MAKEY/exercicis makey makey.pdf`
 - `MAKEY MAKEY/REPTE 1 - MEU MEU.pdf`
 - `MAKEY MAKEY/REPTE 2 - LABERINT.pdf`
 - `MAKEY MAKEY/REPTE 3 - PIANO.pdf`
