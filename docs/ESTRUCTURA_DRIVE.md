@@ -3,6 +3,12 @@
 La copia de Drive conservará los originales. No se renombrará ni eliminará ningún
 archivo hasta haber confirmado el inventario y las licencias.
 
+## Ubicación creada
+
+- Cuenta: `rgarci95@xtec.cat`
+- Carpeta raíz: [ROBOSTEAM LAB — ORIGINALS](https://drive.google.com/drive/folders/1CG9dJ0lagiGYpltMpHcVijyOx6wfDcTI)
+- Estado: estructura creada y verificada; originales todavía no copiados.
+
 ```text
 ROBOSTEAM LAB — ORIGINALS/
 ├── 00_PROJECTE_ORIGINAL/
@@ -30,4 +36,5 @@ ROBOSTEAM LAB — ORIGINALS/
 3. Las versiones optimizadas para la web no se guardan junto a los originales.
 4. Cada recurso publicado conserva su SHA-256 y su identificador `res-*`.
 5. Las aplicaciones externas y materiales sin licencia confirmada se enlazan a su fuente oficial.
+
 
