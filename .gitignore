@@ -1,0 +1,24 @@
+# Dependencias y compilaciones
+node_modules/
+dist/
+.astro/
+.cache/
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+
+# Originales y binarios pesados: viven fuera de Git
+originals/
+media-source/
+*.apk
+*.m4a
+*.mp4
+*.psd
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
+
