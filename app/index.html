@@ -2,79 +2,110 @@
 <html lang="ca">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#081c24">
-  <meta name="description" content="RoboSTEAM Lab: programaci�, rob�tica i cultura maker preparades per portar a l'aula.">
-  <title>RoboSTEAM Lab � De la idea a l'aula</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Programaci� digital de rob�tica, pensament computacional i cultura maker de prim�ria.">
+  <title>RoboSTEAM � Programaci� digital</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#contingut">Ves al contingut</a>
-  <header class="site-header">
-    <a class="brand" href="#inici" aria-label="RoboSTEAM Lab, inici">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span><strong>RoboSTEAM</strong><small>LAB</small></span>
-    </a>
-    <nav aria-label="Navegaci� principal">
-      <a href="#itinerari">Itinerari</a><a href="#activitats">Activitats</a><a href="#biblioteca">Biblioteca</a><a href="#normativa">Normativa</a>
-    </nav>
-    <button class="button button-compact button-light" data-open-planner>Prepara una classe</button>
-  </header>
-
-  <main id="contingut">
-    <section class="hero" id="inici">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Projecte viu de rob�tica educativa</p>
-        <h1>De la idea<br><em>a l'aula.</em></h1>
-        <p class="hero-lead">Una programaci� completa de pensament computacional, rob�tica i cultura maker. Clara per al docent. Emocionant per a l'alumnat.</p>
-        <div class="hero-actions"><button class="button button-primary" data-open-planner>Qu� vols fer dem�?</button><a class="button button-ghost" href="#itinerari">Explora l'itinerari</a></div>
-        <dl class="hero-stats"><div><dt>6</dt><dd>cursos connectats</dd></div><div><dt>130</dt><dd>recursos �nics</dd></div><div><dt>17+</dt><dd>anys d'aula</dd></div></dl>
+  <a class="skip" href="#main">Ves al contingut</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegaci� principal">
+      <a class="logo" href="#programacio" aria-label="RoboSTEAM, inici">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="9"/><path d="M12 26V16l8 5 8-5v10"/></svg>
+        <span><b>RoboSTEAM</b><small>PROGRAMACI� DIGITAL</small></span>
+      </a>
+      <nav>
+        <a class="active" href="#programacio"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 3v4m8-4v4M4 9h16"/></svg><span>Programaci�</span></a>
+        <a href="#projectes"><svg viewBox="0 0 24 24"><path d="M4 7h6l2 2h8v10H4z"/></svg><span>Projectes</span></a>
+        <a href="#recursos"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5zM15 4v4h4M8 12h8M8 16h6"/></svg><span>Documents</span></a>
+        <a href="#activitats"><svg viewBox="0 0 24 24"><path d="M8 4h8v4H8zM6 6H4v14h16V6h-2M8 13h8m-8 4h5"/></svg><span>Activitats</span></a>
+        <a href="#avaluacio"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6M4 20h16"/></svg><span>Avaluaci�</span></a>
+      </nav>
+      <div class="sidebar-note">
+        <span>Fons documental</span><strong>130 recursos</strong><small>Inventariats i classificats</small>
       </div>
-      <div class="hero-visual" aria-label="Univers RoboSTEAM: del pensament a la construcci�">
-        <div class="radar radar-one"></div><div class="radar radar-two"></div>
-        <div class="core">
-          <svg viewBox="0 0 120 120" role="img" aria-label="Robot RoboSTEAM"><path d="M60 18v11M53 13h14"/><rect x="27" y="31" width="66" height="54" rx="17"/><circle cx="47" cy="56" r="7"/><circle cx="73" cy="56" r="7"/><path d="M45 72h30M18 50h9M93 50h9M42 85v17M78 85v17"/></svg>
-          <span>IMAGINA<br>PROGRAMA<br>CONSTRUEIX</span>
+      <div class="profile"><span>RG</span><div><b>Ra�l Garc�a Antol�n</b><small>Autor i administrador</small></div></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button class="mobile-menu" aria-label="Obre el men�">?</button>
+        <div class="breadcrumb"><span>RoboSTEAM</span><i>/</i><b>Programaci� de prim�ria</b></div>
+        <div class="top-actions">
+          <label class="global-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Cerca continguts, robots o �rees"></label>
+          <button class="icon-button" title="Canvis de normativa" aria-label="Canvis de normativa"><svg viewBox="0 0 24 24"><path d="M12 3v2m0 14v2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4M3 12h2m14 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg></button>
         </div>
-        <div class="orbit orbit-a"><span class="node node-yellow">Algoritmes</span></div><div class="orbit orbit-b"><span class="node node-coral">Rob�tica</span></div><div class="orbit orbit-c"><span class="node node-mint">Disseny 3D</span></div><div class="orbit orbit-d"><span class="node node-blue">STEAM</span></div>
-      </div>
-    </section>
+      </header>
 
-    <section class="promise band" aria-label="Valors del projecte"><p><span>01</span> Creat a l'aula</p><p><span>02</span> Llest per aplicar</p><p><span>03</span> Curr�culum connectat</p><p><span>04</span> Sempre actualitzable</p></section>
+      <main id="main">
+        <section class="page-head" id="programacio">
+          <div><p class="overline">CURS 2026-2027 � EDUCACI� PRIM�RIA</p><h1>Programaci� RoboSTEAM</h1><p>Seq�enciaci� de pensament computacional, programaci�, rob�tica i fabricaci� digital de 1r a 6�.</p></div>
+          <div class="head-actions"><button class="button secondary" id="curriculum-button"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM14 3v4h4M9 12h6m-6 4h6"/></svg>Document curricular</button><button class="button primary" id="screen-mode"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Mode pantalla</button></div>
+        </section>
 
-    <section class="section journey" id="itinerari">
-      <div class="section-heading"><div><p class="eyebrow dark"><span></span> Una progressi� amb sentit</p><h2>Un viatge de sis cursos</h2></div><p>Cada etapa recupera all� apr�s i obre un repte nou: de donar instruccions a una abella fins a construir sistemes interactius.</p></div>
-      <div class="course-map" role="list" aria-label="Itinerari de primer a sis�">
-        <button class="course active" data-course="1r" role="listitem"><b>1r</b><span>Descobreixo</span><small>Bee-Bot � seq��ncies</small></button><button class="course" data-course="2n" role="listitem"><b>2n</b><span>Planifico</span><small>Blue-Bot � reptes</small></button><button class="course" data-course="3r" role="listitem"><b>3r</b><span>Creo</span><small>Scratch � Makey Makey</small></button><button class="course" data-course="4t" role="listitem"><b>4t</b><span>Connecto</span><small>Robots � sensors</small></button><button class="course" data-course="5�" role="listitem"><b>5�</b><span>Construeixo</span><small>micro:bit � disseny 3D</small></button><button class="course" data-course="6�" role="listitem"><b>6�</b><span>Transformo</span><small>Projectes RoboSTEAM</small></button>
-      </div>
-      <div class="course-detail" aria-live="polite"><div><span id="course-kicker">1r � Iniciaci�</span><h3 id="course-title">Aprendre a pensar abans de programar</h3></div><p id="course-copy">Orientaci�, seq��ncies i instruccions precises mitjan�ant joc, moviment i Bee-Bot.</p><div id="course-tags" class="tag-row"><span>Pensament computacional</span><span>Bee-Bot</span><span>Treball cooperatiu</span></div></div>
-    </section>
+        <section class="status-row" aria-label="Resum de la programaci�">
+          <article><span class="status-icon blue"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 4v16"/></svg></span><div><small>Etapes</small><strong>6 cursos � 18 trimestres</strong></div></article>
+          <article><span class="status-icon green"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8M16 7h4v4"/></svg></span><div><small>Progressi�</small><strong>De la seq��ncia al projecte</strong></div></article>
+          <article><span class="status-icon amber"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5ZM5 11v6l7 4 7-4v-6"/></svg></span><div><small>�mbits</small><strong>STEAM � Digital � Transversal</strong></div></article>
+          <article><span class="status-icon violet"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6zM9 8h6m-6 4h6m-6 4h4"/></svg></span><div><small>Documentaci�</small><strong>Fitxes, r�briques i annexos</strong></div></article>
+        </section>
 
-    <section class="section activities-section" id="activitats">
-      <div class="section-heading"><div><p class="eyebrow dark"><span></span> La resposta per a dem�</p><h2>Activitats llestes per fer</h2></div><p>Tria una proposta, revisa la preparaci� i entra a classe amb els recursos, les passes i l'avaluaci� a punt.</p></div>
-      <div class="filter-bar" aria-label="Filtres d'activitats"><button class="filter active" data-filter="all">Totes</button><button class="filter" data-filter="inicial">Cicle inicial</button><button class="filter" data-filter="mitja">Cicle mitj�</button><button class="filter" data-filter="superior">Cicle superior</button></div>
-      <div class="activity-grid" id="activity-grid"></div>
-    </section>
+        <section class="panel program-panel">
+          <div class="panel-head"><div><h2>Seq�enciaci� anual</h2><p>Selecciona un curs per consultar-ne la programaci�, les unitats i els recursos associats.</p></div><div class="view-switch" aria-label="Vista"><button class="active">Graella</button><button>Llista</button></div></div>
+          <div class="course-tabs" id="course-tabs" role="tablist" aria-label="Cursos"></div>
+          <div class="program-layout">
+            <div class="term-list" id="term-list"></div>
+            <aside class="course-summary" id="course-summary"></aside>
+          </div>
+        </section>
 
-    <section class="section library" id="biblioteca">
-      <div class="library-copy">
-        <p class="eyebrow"><span></span> Biblioteca RoboSTEAM</p><h2>Tot el que necessites.<br>Sense perdre't en carpetes.</h2><p>Materials imprimibles, guies, targetes, r�briques i arxius de projecte catalogats per curs, dispositiu i activitat.</p>
-        <div class="library-search"><label for="resource-search">Cerca dins la biblioteca</label><div><input id="resource-search" type="search" placeholder="Ex. planetes, Bee-Bot, r�brica."><button id="resource-submit">Cerca</button></div></div><p id="resource-result" class="search-result" aria-live="polite">130 recursos �nics inventariats � 128 ja copiats a Drive</p>
-      </div>
-      <div class="resource-stack" aria-label="Mostra de recursos"><article class="resource-card resource-yellow"><span>PDF � IMPRIMIBLE</span><strong>Targetes<br>de planetes</strong><small>Bee-Bot � Cicle inicial</small></article><article class="resource-card resource-coral"><span>GUIA DOCENT</span><strong>Aventura<br>submarina</strong><small>RoboRepte � Projecte</small></article><article class="resource-card resource-mint"><span>AVALUACI�</span><strong>R�brica<br>competencial</strong><small>Editable � Tots els cicles</small></article></div>
-    </section>
+        <section class="section-block" id="projectes">
+          <div class="section-title"><div><p class="overline">ITINERARIS TECNOL�GICS</p><h2>Projectes per robot i tecnologia</h2><p>Cada projecte reuneix la progressi�, les activitats puntuals, les connexions curriculars i els materials necessaris.</p></div><button class="text-button">Veure tots els projectes</button></div>
+          <div class="project-grid" id="project-grid"></div>
+        </section>
 
-    <section class="section live" id="normativa">
-      <div class="live-badge"><i></i> Sistema viu</div><div><p class="eyebrow dark"><span></span> Curr�culum sense caducitat</p><h2>La normativa canvia.<br>El projecte s'hi adapta.</h2></div><p>Les activitats i els elements curriculars viuen separats per� connectats. Quan una norma canvia, l'actualitzaci� es propaga sense haver de reconstruir tota la programaci�.</p><div class="update-card"><span>Estat curricular</span><strong>Preparat per versionar</strong><small>Proper pas: incorporar i validar la normativa vigent de Catalunya.</small></div>
-    </section>
+        <section class="split-grid" id="activitats">
+          <div class="panel finder-panel">
+            <div class="panel-head compact"><div><p class="overline">CERCA PEDAG�GICA</p><h2>Troba una activitat vinculada</h2></div></div>
+            <div class="filter-grid">
+              <label>Curs<select id="filter-course"><option value="all">Tots els cursos</option><option>1r</option><option>2n</option><option>3r</option><option>4t</option><option>5�</option><option>6�</option></select></label>
+              <label>�rea<select id="filter-area"><option value="all">Totes les �rees</option><option>Matem�tiques</option><option>Coneixement del medi</option><option>Lleng�es</option><option>Educaci� art�stica</option><option>Educaci� f�sica</option></select></label>
+              <label>Contingut<select id="filter-content"><option value="all">Qualsevol contingut</option><option>Algoritmes</option><option>Geometria</option><option>Dades i sensors</option><option>Narrativa digital</option><option>Mecanismes</option></select></label>
+              <label>Material<select id="filter-material"><option value="all">Qualsevol material</option><option>Bee-Bot</option><option>Makey Makey</option><option>micro:bit</option><option>Robot m�bil</option><option>Sense dispositiu</option></select></label>
+            </div>
+            <button class="button primary wide" id="find-activities">Mostra activitats compatibles</button>
+            <div class="finder-result" id="finder-result">Selecciona criteris per consultar les activitats que deriven de la programaci�.</div>
+          </div>
 
-    <section class="section author"><div class="author-monogram">RG</div><div><p class="eyebrow dark"><span></span> Un projecte amb criteri docent</p><h2>Creat per Ra�l Garc�a Antol�n</h2></div><p>22 anys de doc�ncia i m�s de 17 integrant programaci� i rob�tica a l'aula. Una proposta nascuda de provar, observar, ajustar i tornar-hi.</p></section>
-  </main>
+          <div class="panel docs-panel" id="recursos">
+            <div class="panel-head compact"><div><p class="overline">DOCUMENTACI� DE CONSULTA</p><h2>Documents destacats</h2></div><button class="text-button">Biblioteca completa</button></div>
+            <div class="doc-list">
+              <button class="doc-row"><span class="file-icon pdf">PDF</span><span><b>Programaci� anual de cicle inicial</b><small>1r i 2n � 18 sessions</small></span><em>2,1 MB</em></button>
+              <button class="doc-row"><span class="file-icon guide">GUIA</span><span><b>Orientacions per a la gesti� de l'aula</b><small>Agrupaments, rols i preparaci�</small></span><em>Consulta</em></button>
+              <button class="doc-row"><span class="file-icon rubric">R�B</span><span><b>R�brica de pensament computacional</b><small>Editable � Tots els cicles</small></span><em>DOCX</em></button>
+              <button class="doc-row"><span class="file-icon annex">ANN</span><span><b>Inventari de materials i robots</b><small>Material necessari per projecte</small></span><em>Actualitzat</em></button>
+            </div>
+          </div>
+        </section>
 
-  <footer><div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>RoboSTEAM</strong><small>LAB</small></span></div><p>Programaci� � Rob�tica � Cultura maker</p><p>Prototip Fase 1 � 2026</p></footer>
+        <section class="resource-showcase" id="avaluacio">
+          <div class="showcase-copy"><p class="overline">MATERIALS VISUALS I MODE AULA</p><h2>Del document a la pantalla de classe</h2><p>Les fitxes docents conviuen amb versions projectables: consignes netes, imatges grans, temporitzadors, pistes i recursos gr�fics sense informaci� sensible per a l'alumnat.</p><div class="feature-list"><span><i>V</i> Vista docent amb preparaci� i avaluaci�</span><span><i>V</i> Vista d'alumnat per projectar</span><span><i>V</i> Annexos imprimibles i desc�rregues</span></div></div>
+          <div class="screen-preview" aria-label="Exemple de recurs projectable">
+            <div class="screen-bar"><span></span><span></span><span></span><b>MISSI� � TORNAR DE MART</b></div>
+            <div class="mission-visual">
+              <svg viewBox="0 0 500 280" role="img" aria-label="Robot explorador a Mart"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17162e"/><stop offset="1" stop-color="#c14f36"/></linearGradient></defs><rect width="500" height="280" rx="16" fill="url(#sky)"/><circle cx="405" cy="64" r="36" fill="#f8c4a3" opacity=".9"/><path d="M0 205c80-30 130-9 190-35s124-23 180 5 88 15 130 3v102H0Z" fill="#923b30"/><path d="M0 232c80-28 148 10 225-21s150 8 275-5v74H0Z" fill="#5f2927"/><g transform="translate(194 126)" stroke="#eef3f8" stroke-width="5" fill="#293548"><rect x="20" y="18" width="82" height="54" rx="10"/><path d="M38 18 49 0h28l9 18M61 0v-18m0 0 20-9"/><circle cx="42" cy="81" r="16"/><circle cx="86" cy="81" r="16"/><path d="M14 43H0m108 0h16"/><circle cx="46" cy="42" r="5" fill="#62d4ff"/><circle cx="77" cy="42" r="5" fill="#62d4ff"/></g><path d="M82 208h43m-22-21 22 21-22 21M378 203h45" stroke="#ffcf4a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div><span>REPTE 02</span><h3>Programa una ruta segura fins a la base</h3><p>Evita els cr�ters i calcula l'energia necess�ria.</p><button>Comen�a el repte</button></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
 
-  <dialog id="planner"><button class="dialog-close" data-close-planner aria-label="Tanca">�</button><p class="eyebrow dark"><span></span> Selector docent</p><h2>Preparem la teva pr�xima classe</h2><p>Tria tres dades i et proposarem el millor punt de partida.</p><form id="planner-form"><label>Curs<select name="course"><option>1r o 2n</option><option>3r o 4t</option><option>5� o 6�</option></select></label><label>Temps disponible<select name="time"><option>45 minuts</option><option>90 minuts</option><option>Projecte de diverses sessions</option></select></label><label>Material<select name="material"><option>Bee-Bot / Blue-Bot</option><option>Makey Makey</option><option>micro:bit</option><option>Sense robot</option></select></label><button class="button button-primary" type="submit">Troba una activitat</button></form><div id="planner-result" class="planner-result" aria-live="polite"></div></dialog>
-  <dialog id="activity-modal"><button class="dialog-close" data-close-activity aria-label="Tanca">�</button><div id="activity-detail"></div></dialog>
+  <dialog id="program-dialog"><button class="dialog-close" aria-label="Tanca">�</button><div id="dialog-content"></div></dialog>
+  <dialog id="screen-dialog" class="screen-dialog"><button class="dialog-close" aria-label="Surt del mode pantalla">�</button><div class="projection"><span>1r � PENSAMENT COMPUTACIONAL</span><h2>Com arribem fins al planeta blau?</h2><div class="projection-grid"><div class="grid-board" aria-label="Tauler de programaci�"><i>??</i><i></i><i>??</i><i></i><i></i><i></i><i>??</i><i></i><i>??</i></div><div><h3>Prepareu la seq��ncia</h3><ol><li>Observeu el recorregut.</li><li>Col�loqueu les targetes d'instruccions.</li><li>Comproveu-la amb el robot.</li><li>Si no funciona, localitzeu l'error.</li></ol><button class="projection-timer">15:00</button></div></div></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>
