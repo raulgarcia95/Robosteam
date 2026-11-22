@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5b82e">
+  <meta name="description" content="Programació didàctica RoboSTEAM de primària, navegable per cursos, materials i continguts.">
+  <title>RoboSTEAM · Programació didàctica digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#programacio">Ves a la programació</a>
+  <header class="site-header">
+    <a class="brand" href="#inici" aria-label="RoboSTEAM, inici"><span class="brand-grid" aria-hidden="true">ROBO</span><strong>STEAM</strong><small>PROGRAMACIÓ DIDÀCTICA DIGITAL</small></a>
+    <button class="menu-toggle" aria-label="Obre el menú">MENÚ</button>
+    <nav class="main-nav" aria-label="Navegació principal"><a class="active" href="#programacio">Programació</a><a href="#guia">Guia de centre</a><a href="#materials">Materials</a><a href="#roboreptes">RoboReptes</a><a href="#avaluacio">Avaluació</a></nav>
+    <button class="search-trigger" id="search-trigger" aria-label="Obre la cerca">CERCAR <span>⌕</span></button>
+  </header>
+  <main>
+    <section class="hero" id="inici">
+      <div class="hero-noise"></div>
+      <img class="cover-art art-bee" src="assets-v3/cover-art/abella.png" alt="Abella de la portada original">
+      <img class="cover-art art-drone" src="assets-v3/cover-art/dron.png" alt="Dron de la portada original">
+      <img class="cover-art art-robot" src="assets-v3/cover-art/robot.png" alt="Robot de la portada original">
+      <div class="hero-copy"><p class="eyebrow">EDUCACIÓ PRIMÀRIA · 1r—6è</p><h1>La programació<br><span>RoboSTEAM</span>,<br>ara navegable.</h1><p class="hero-lead">La guia completa per planificar els cursos, preparar cada sessió i consultar els materials sense haver de tornar al PDF.</p><div class="hero-actions"><a class="action dark" href="#programacio">Entrar a la programació <b>→</b></a><a class="action line" href="#com-consultar">Com està organitzada</a></div></div>
+      <aside class="hero-index" aria-label="Resum de continguts"><span>PROGRAMACIÓ ORIGINAL</span><b>6</b><small>cursos</small><b>18</b><small>trimestres</small><b>+90</b><small>sessions i reptes</small></aside>
+    </section>
+    <section class="entry-points" id="com-consultar">
+      <header class="section-heading"><p>UNA PROGRAMACIÓ, TRES MANERES D’ENTRAR-HI</p><h2>Troba el que necessites sense perdre l’estructura pedagògica.</h2></header>
+      <div class="entry-grid"><button class="entry active" data-entry="course"><span>01</span><b>Per curs</b><small>Programació trimestral i sessió a sessió</small><i>1r · 2n · 3r · 4t · 5è · 6è</i></button><button class="entry" data-entry="material"><span>02</span><b>Per material</b><small>Del robot o l’entorn a les propostes vinculades</small><i>Bee-Bot · Scratch · LEGO · micro:bit…</i></button><button class="entry" data-entry="content"><span>03</span><b>Per contingut</b><small>Sabers, àrees i capacitats treballades</small><i>Algoritmes · sensors · mecanismes · dades…</i></button></div>
+    </section>
+    <section class="program" id="programacio">
+      <div class="program-title"><div><p class="section-number">01 / PROGRAMACIÓ</p><h2>Programació de les sessions</h2></div><p>És el nucli del projecte. Manté la seqüència de la programació original i connecta cada trimestre amb les seves situacions d’aprenentatge, recursos i criteris d’avaluació.</p></div>
+      <div class="course-bar" id="course-tabs" role="tablist" aria-label="Cursos de primària"></div><div class="course-intro" id="course-intro"></div><div class="term-columns" id="term-columns"></div>
+    </section>
+    <section class="guide" id="guia">
+      <img class="cover-art guide-arm" src="assets-v3/cover-art/brac.png" alt="Braç robòtic de la portada original">
+      <div class="guide-head"><p class="section-number">02 / GUIA DE CENTRE</p><h2>Tot el recorregut de la teva programació, convertit en una guia de treball.</h2></div>
+      <ol class="guide-route">
+        <li><span>01</span><div><b>Marc curricular i competencial</b><p>Pensament computacional, LOMLOE, competència digital i connexions transversals.</p></div><button data-guide="Marc curricular">Consultar</button></li>
+        <li><span>02</span><div><b>El projecte i la metodologia</b><p>Finalitat, organització dels grups, rols, cultura maker, espais i dinàmica de les sessions.</p></div><button data-guide="Projecte i metodologia">Consultar</button></li>
+        <li><span>03</span><div><b>Aplicacions, recursos i entorns</b><p>Bee-Bot, Blue-Bot, ScratchJr, Code.org, Makey Makey, Robotis, LEGO, Scratch, micro:bit, CoSpaces, drons i Tinkercad.</p></div><button data-guide="Aplicacions i recursos">Consultar</button></li>
+        <li><span>04</span><div><b>Seqüència general de sabers</b><p>Progressió de cicle inicial a superior: de la programació analògica als projectes interactius.</p></div><button data-guide="Seqüència de sabers">Consultar</button></li>
+        <li><span>05</span><div><b>Situacions d’aprenentatge</b><p>Descripció, competències, objectius, sabers, desenvolupament, activitats i criteris.</p></div><button data-guide="Situacions d’aprenentatge">Consultar</button></li>
+        <li><span>06</span><div><b>Rúbriques i avaluació</b><p>Instruments per cicles, observació del procés, autoavaluació i coavaluació.</p></div><button data-guide="Avaluació">Consultar</button></li>
+      </ol>
+    </section>
+    <section class="materials" id="materials"><div class="materials-head"><div><p class="section-number">03 / MATERIALS I ENTORNS</p><h2>Parteix del material; arriba a les sessions.</h2></div><div class="filter-row" id="material-filters"></div></div><div class="material-grid" id="material-grid"></div></section>
+    <section class="roboreptes" id="roboreptes">
+      <div class="roboreptes-copy"><p class="section-number">04 / ROBOREPTES · 4t</p><h2>Les missions reals.<br>Les il·lustracions originals.</h2><p>Aquest apartat utilitza exclusivament els taulers, personatges, perills, targetes i solucions que formen part dels teus materials. No hi ha reinterpretacions gràfiques.</p><div class="asset-count"><b>47</b><span>imatges originals<br>ja classificades</span></div></div>
+      <div class="mission-grid">
+        <article class="mission submarine"><img src="assets-v3/web/submarine.jpg" alt="Tauler original d’Aventura submarina"><div><span>ROBOREPTE 03</span><h3>Aventura submarina</h3><p>Taulers, coves, perills i solucions originals.</p><button data-mission="submarine">Veure materials</button></div></article>
+        <article class="mission mars"><img src="assets-v3/web/mars.jpg" alt="Tauler original de Missió tornar de Mart"><div><span>ROBOREPTE 01</span><h3>Missió tornar de Mart</h3><p>Tauler, energia, obstacles i targetes originals.</p><button data-mission="mars">Veure materials</button></div></article>
+        <article class="mission lab"><img src="assets-v3/web/lab.jpg" alt="Elements originals de Pànic al laboratori"><div><span>ROBOREPTE 02</span><h3>Perill al laboratori</h3><p>Elements, combinacions i taula periòdica originals.</p><button data-mission="lab">Veure materials</button></div></article>
+      </div>
+    </section>
+    <section class="assessment" id="avaluacio"><div><p class="section-number">05 / AVALUACIÓ</p><h2>Avaluar el procés,<br>no només el robot.</h2></div><div class="assessment-grid"><article><span>01</span><b>Observació docent</b><p>Graelles de seguiment vinculades als criteris de cada situació d’aprenentatge.</p></article><article><span>02</span><b>Autoavaluació</b><p>Reflexió de l’alumnat sobre l’estratègia, la depuració i la contribució al grup.</p></article><article><span>03</span><b>Coavaluació</b><p>Valoració dels processos i productes amb indicadors compartits.</p></article><article><span>04</span><b>Rúbriques per cicle</b><p>Instruments específics per a cicle inicial, mitjà i superior.</p></article></div></section>
+  </main>
+  <footer><div class="footer-brand"><b>ROBO<span>STEAM</span></b><small>Programació didàctica digital</small></div><p>Projecte de Raúl García Antolín · Llicència CC BY-NC-SA 4.0</p><a href="#inici">Tornar a l’inici ↑</a></footer>
+  <dialog id="detail-dialog"><button class="dialog-close" aria-label="Tanca">×</button><div id="dialog-content"></div></dialog>
+  <dialog id="search-dialog"><button class="dialog-close" aria-label="Tanca">×</button><div class="search-sheet"><p>CERCA TRANSVERSAL</p><h2>Què vols preparar?</h2><input id="global-search" type="search" placeholder="Ex.: sensors, 4t, matemàtiques, Bee-Bot…"><div id="search-results"></div></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
