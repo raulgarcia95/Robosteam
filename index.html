@@ -1,64 +1,929 @@
-<!doctype html>
-<html lang="ca">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f5b82e">
-  <meta name="description" content="Programació didàctica RoboSTEAM de primària, navegable per cursos, materials i continguts.">
-  <title>RoboSTEAM · Programació didàctica digital</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip" href="#programacio">Ves a la programació</a>
-  <header class="site-header">
-    <a class="brand" href="#inici" aria-label="RoboSTEAM, inici"><span class="brand-grid" aria-hidden="true">ROBO</span><strong>STEAM</strong><small>PROGRAMACIÓ DIDÀCTICA DIGITAL</small></a>
-    <button class="menu-toggle" aria-label="Obre el menú">MENÚ</button>
-    <nav class="main-nav" aria-label="Navegació principal"><a class="active" href="#programacio">Programació</a><a href="#guia">Guia de centre</a><a href="#materials">Materials</a><a href="#roboreptes">RoboReptes</a><a href="#avaluacio">Avaluació</a></nav>
-    <button class="search-trigger" id="search-trigger" aria-label="Obre la cerca">CERCAR <span>⌕</span></button>
-  </header>
-  <main>
-    <section class="hero" id="inici">
-      <div class="hero-noise"></div>
-      <img class="cover-art art-bee" src="assets-v3/cover-art/abella.png" alt="Abella de la portada original">
-      <img class="cover-art art-drone" src="assets-v3/cover-art/dron.png" alt="Dron de la portada original">
-      <img class="cover-art art-robot" src="assets-v3/cover-art/robot.png" alt="Robot de la portada original">
-      <div class="hero-copy"><p class="eyebrow">EDUCACIÓ PRIMÀRIA · 1r—6è</p><h1>La programació<br><span>RoboSTEAM</span>,<br>ara navegable.</h1><p class="hero-lead">La guia completa per planificar els cursos, preparar cada sessió i consultar els materials sense haver de tornar al PDF.</p><div class="hero-actions"><a class="action dark" href="#programacio">Entrar a la programació <b>→</b></a><a class="action line" href="#com-consultar">Com està organitzada</a></div></div>
-      <aside class="hero-index" aria-label="Resum de continguts"><span>PROGRAMACIÓ ORIGINAL</span><b>6</b><small>cursos</small><b>18</b><small>trimestres</small><b>+90</b><small>sessions i reptes</small></aside>
-    </section>
-    <section class="entry-points" id="com-consultar">
-      <header class="section-heading"><p>UNA PROGRAMACIÓ, TRES MANERES D’ENTRAR-HI</p><h2>Troba el que necessites sense perdre l’estructura pedagògica.</h2></header>
-      <div class="entry-grid"><button class="entry active" data-entry="course"><span>01</span><b>Per curs</b><small>Programació trimestral i sessió a sessió</small><i>1r · 2n · 3r · 4t · 5è · 6è</i></button><button class="entry" data-entry="material"><span>02</span><b>Per material</b><small>Del robot o l’entorn a les propostes vinculades</small><i>Bee-Bot · Scratch · LEGO · micro:bit…</i></button><button class="entry" data-entry="content"><span>03</span><b>Per contingut</b><small>Sabers, àrees i capacitats treballades</small><i>Algoritmes · sensors · mecanismes · dades…</i></button></div>
-    </section>
-    <section class="program" id="programacio">
-      <div class="program-title"><div><p class="section-number">01 / PROGRAMACIÓ</p><h2>Programació de les sessions</h2></div><p>És el nucli del projecte. Manté la seqüència de la programació original i connecta cada trimestre amb les seves situacions d’aprenentatge, recursos i criteris d’avaluació.</p></div>
-      <div class="course-bar" id="course-tabs" role="tablist" aria-label="Cursos de primària"></div><div class="course-intro" id="course-intro"></div><div class="term-columns" id="term-columns"></div>
-    </section>
-    <section class="guide" id="guia">
-      <img class="cover-art guide-arm" src="assets-v3/cover-art/brac.png" alt="Braç robòtic de la portada original">
-      <div class="guide-head"><p class="section-number">02 / GUIA DE CENTRE</p><h2>Tot el recorregut de la teva programació, convertit en una guia de treball.</h2></div>
-      <ol class="guide-route">
-        <li><span>01</span><div><b>Marc curricular i competencial</b><p>Pensament computacional, LOMLOE, competència digital i connexions transversals.</p></div><button data-guide="Marc curricular">Consultar</button></li>
-        <li><span>02</span><div><b>El projecte i la metodologia</b><p>Finalitat, organització dels grups, rols, cultura maker, espais i dinàmica de les sessions.</p></div><button data-guide="Projecte i metodologia">Consultar</button></li>
-        <li><span>03</span><div><b>Aplicacions, recursos i entorns</b><p>Bee-Bot, Blue-Bot, ScratchJr, Code.org, Makey Makey, Robotis, LEGO, Scratch, micro:bit, CoSpaces, drons i Tinkercad.</p></div><button data-guide="Aplicacions i recursos">Consultar</button></li>
-        <li><span>04</span><div><b>Seqüència general de sabers</b><p>Progressió de cicle inicial a superior: de la programació analògica als projectes interactius.</p></div><button data-guide="Seqüència de sabers">Consultar</button></li>
-        <li><span>05</span><div><b>Situacions d’aprenentatge</b><p>Descripció, competències, objectius, sabers, desenvolupament, activitats i criteris.</p></div><button data-guide="Situacions d’aprenentatge">Consultar</button></li>
-        <li><span>06</span><div><b>Rúbriques i avaluació</b><p>Instruments per cicles, observació del procés, autoavaluació i coavaluació.</p></div><button data-guide="Avaluació">Consultar</button></li>
-      </ol>
-    </section>
-    <section class="materials" id="materials"><div class="materials-head"><div><p class="section-number">03 / MATERIALS I ENTORNS</p><h2>Parteix del material; arriba a les sessions.</h2></div><div class="filter-row" id="material-filters"></div></div><div class="material-grid" id="material-grid"></div></section>
-    <section class="roboreptes" id="roboreptes">
-      <div class="roboreptes-copy"><p class="section-number">04 / ROBOREPTES · 4t</p><h2>Les missions reals.<br>Les il·lustracions originals.</h2><p>Aquest apartat utilitza exclusivament els taulers, personatges, perills, targetes i solucions que formen part dels teus materials. No hi ha reinterpretacions gràfiques.</p><div class="asset-count"><b>45</b><span>imatges originals<br>ja classificades</span></div></div>
-      <div class="mission-grid">
-        <article class="mission submarine"><img src="assets-v3/web/submarine.jpg" alt="Tauler original d’Aventura submarina"><div><span>ROBOREPTE 03</span><h3>Aventura submarina</h3><p>Taulers, coves, perills i solucions originals.</p><button data-mission="submarine">Veure materials</button></div></article>
-        <article class="mission mars"><img src="assets-v3/web/mars.jpg" alt="Tauler original de Missió tornar de Mart"><div><span>ROBOREPTE 01</span><h3>Missió tornar de Mart</h3><p>Tauler, energia, obstacles i targetes originals.</p><button data-mission="mars">Veure materials</button></div></article>
-        <article class="mission lab"><img src="assets-v3/web/lab.jpg" alt="Elements originals de Pànic al laboratori"><div><span>ROBOREPTE 02</span><h3>Perill al laboratori</h3><p>Elements, combinacions i taula periòdica originals.</p><button data-mission="lab">Veure materials</button></div></article>
-      </div>
-    </section>
-    <section class="assessment" id="avaluacio"><div><p class="section-number">05 / AVALUACIÓ</p><h2>Avaluar el procés,<br>no només el robot.</h2></div><div class="assessment-grid"><article><span>01</span><b>Observació docent</b><p>Graelles de seguiment vinculades als criteris de cada situació d’aprenentatge.</p></article><article><span>02</span><b>Autoavaluació</b><p>Reflexió de l’alumnat sobre l’estratègia, la depuració i la contribució al grup.</p></article><article><span>03</span><b>Coavaluació</b><p>Valoració dels processos i productes amb indicadors compartits.</p></article><article><span>04</span><b>Rúbriques per cicle</b><p>Instruments específics per a cicle inicial, mitjà i superior.</p></article></div></section>
-  </main>
-  <footer><div class="footer-brand"><b>ROBO<span>STEAM</span></b><small>Programació didàctica digital</small></div><p>Projecte de Raúl García Antolín · Llicència CC BY-NC-SA 4.0</p><a href="#inici">Tornar a l’inici ↑</a></footer>
-  <dialog id="detail-dialog"><button class="dialog-close" aria-label="Tanca">×</button><div id="dialog-content"></div></dialog>
-  <dialog id="search-dialog"><button class="dialog-close" aria-label="Tanca">×</button><div class="search-sheet"><p>CERCA TRANSVERSAL</p><h2>Què vols preparar?</h2><input id="global-search" type="search" placeholder="Ex.: sensors, 4t, matemàtiques, Bee-Bot…"><div id="search-results"></div></div></dialog>
-  <script src="app.js"></script>
-</body>
-</html>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>Projecte RoboSTEAM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Projecte RoboSTEAM. Programació de 1r a 6è de primària: unitats, sessions, materials, situacions d'aprenentatge i rúbriques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a printed school timetable — one ruled grid of course × term with the real robot in each cell; units open as plain ruled lists of sessions and their materials. */
+:root{
+  --bg:#ffffff; --ink:#111418; --mute:#5b6470; --rule:#e2e5e9; --soft:#f3f4f6; --hover:#f7f8f9; --link:#1d4ed8;
+  --ini:#ffc21a; --ini-ink:#111418; --ini-tx:#8a6100;
+  --mit:#00a37a; --mit-ink:#ffffff; --mit-tx:#007a5b;
+  --sup:#3157e6; --sup-ink:#ffffff; --sup-tx:#2747c4;
+  --ae:#0f7a48; --an:#5a8f1c; --as:#a87300; --na:#c2410c;
+  --ae-bg:#e7f5ee; --an-bg:#eff6e4; --as-bg:#fbf3df; --na-bg:#fdece4;
+  --sky:#99c1ec; --wave:#aed1f7; --frame:#0758ac; --navy:#0b2e5c;
+  --display:"Archivo", "Arial Narrow", system-ui, sans-serif;
+  --body:"Public Sans", "Segoe UI", system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0f1114; --ink:#eceef1; --mute:#9aa3ae; --rule:#262a31; --soft:#181b20; --hover:#15181c; --link:#7aa2ff;
+  --ini:#ffc93a; --ini-tx:#ffd35c; --mit:#13c495; --mit-ink:#06140f; --mit-tx:#3fd9ad; --sup:#6f8cff; --sup-ink:#0b1030; --sup-tx:#93a9ff;
+  --ae:#4fd18f; --an:#a6d65a; --as:#f0c04f; --na:#ff8a5c; --ae-bg:#11291d; --an-bg:#1c2614; --as-bg:#2b2412; --na-bg:#2e1a13; --sky:#0c2346; --wave:#12305c; --frame:#4a8fe0; --navy:#cfe2fa; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0f1114; --ink:#eceef1; --mute:#9aa3ae; --rule:#262a31; --soft:#181b20; --hover:#15181c; --link:#7aa2ff;
+  --ini:#ffc93a; --ini-tx:#ffd35c; --mit:#13c495; --mit-ink:#06140f; --mit-tx:#3fd9ad; --sup:#6f8cff; --sup-ink:#0b1030; --sup-tx:#93a9ff;
+  --ae:#4fd18f; --an:#a6d65a; --as:#f0c04f; --na:#ff8a5c; --ae-bg:#11291d; --an-bg:#1c2614; --as-bg:#2b2412; --na-bg:#2e1a13; --sky:#0c2346; --wave:#12305c; --frame:#4a8fe0; --navy:#cfe2fa; color-scheme:dark }
+*{box-sizing:border-box}
+html{background:var(--sky)}
+body{background:transparent; color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.55}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:30; background:var(--bg)}
+a{color:inherit} button,select,input{font:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--link); outline-offset:2px}
+h1,h2,h3{font-family:var(--display); margin:0; line-height:1.05; text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1200px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px))}
+.cy-inicial{--cy:var(--ini); --cy-ink:var(--ini-ink); --cy-tx:var(--ini-tx)}
+.cy-mitja{--cy:var(--mit); --cy-ink:var(--mit-ink); --cy-tx:var(--mit-tx)}
+.cy-superior{--cy:var(--sup); --cy-ink:var(--sup-ink); --cy-tx:var(--sup-tx)}
+.small{font-size:.86rem; color:var(--mute)}
+
+/* fons blau de la portada */
+.sky{position:fixed; inset:0; z-index:-1; background:var(--sky); color:var(--wave); pointer-events:none}
+.sky svg{width:100%; height:100%; display:block}
+main.sheet{background:var(--bg); border:3px solid var(--frame); margin-top:28px; margin-bottom:28px; padding:34px 32px 60px}
+main.is-cover{background:none; border:0; padding:0}
+.vh-only{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+
+/* portada */
+.cover{display:flex; flex-direction:column; align-items:center; gap:22px; padding:26px 0 34px}
+.poster{display:block; width:min(100%, 760px, max(300px, calc((100svh - 200px) * 1240 / 1754))); height:auto; aspect-ratio:1240 / 1754; border-radius:4px; box-shadow:0 2px 6px rgba(7,40,90,.18), 0 22px 48px rgba(7,40,90,.28)}
+.go{display:flex; flex-wrap:wrap; justify-content:center; gap:10px}
+.go a{border:2px solid var(--frame); background:var(--bg); color:var(--ink); padding:10px 18px; font-weight:700; text-decoration:none}
+.go a:hover{background:var(--frame); color:#fff}
+.go a.pri{background:var(--frame); color:#fff}
+.go a.pri:hover{background:var(--navy); border-color:var(--navy); color:var(--bg)}
+
+/* adhesiu promocional */
+.cover{--pw:min(100%, 760px, max(300px, calc((100svh - 200px) * 1240 / 1754)))}
+.pstage{position:relative; width:var(--pw)}
+.pwrap{position:relative; display:block; width:100%; container-type:inline-size; text-decoration:none; cursor:zoom-in; border-radius:4px}
+.pwrap .poster{width:100%; transition:transform .25s ease, box-shadow .25s ease}
+.pwrap:hover .poster, .pwrap:focus-visible .poster{transform:translateY(-4px); box-shadow:0 4px 10px rgba(7,40,90,.2), 0 30px 60px rgba(7,40,90,.34)}
+.pwrap .cue{position:absolute; left:50%; bottom:13%; transform:translate(-50%,6px); background:var(--frame); color:#fff; font-weight:700; font-size:.92rem; padding:8px 14px; border-radius:999px; white-space:nowrap; opacity:0; transition:opacity .2s, transform .2s; pointer-events:none; box-shadow:0 6px 16px rgba(7,40,90,.35)}
+.pwrap:hover .cue, .pwrap:focus-visible .cue{opacity:1; transform:translate(-50%,0)}
+@media (hover:none){ .pwrap .cue{opacity:1; transform:translate(-50%,0); font-size:.82rem; padding:6px 12px} }
+.sticker{position:absolute; top:24%; left:calc(100% + 34px); width:clamp(170px, calc((100vw - var(--pw)) / 2 - 70px), 290px); aspect-ratio:1; border-radius:50%; container-type:inline-size; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:2.6cqw; padding:0; color:#0b2e5c; font-family:var(--display); line-height:1; transform:rotate(11deg);
+  background:radial-gradient(circle at 34% 28%, #fff1b0 0, #ffd23f 26%, #ffc21a 58%, #f0a500 100%);
+  box-shadow:0 2px 3px rgba(0,0,0,.18), 0 10px 22px rgba(7,40,90,.38); animation:pop .6s cubic-bezier(.3,1.6,.5,1) .35s both; pointer-events:none}
+.sticker::before{content:""; position:absolute; inset:5.5cqw; border:.9cqw dashed rgba(11,46,92,.55); border-radius:50%}
+.sticker::after{content:""; position:absolute; inset:0; border-radius:50%; background:linear-gradient(125deg, rgba(255,255,255,.55) 0 18%, transparent 34%)}
+.sticker .s1{background:#0b2e5c; color:#fff; font-family:var(--body); font-weight:700; font-size:6.6cqw; letter-spacing:.02em; padding:2.4cqw 4.5cqw; border-radius:1.5cqw; white-space:nowrap}
+.sticker .s2{font-family:var(--body); font-weight:700; font-size:7.6cqw}
+.sticker .s3{font-weight:900; font-stretch:66%; font-size:12.5cqw; max-width:84%; letter-spacing:-.01em; text-transform:uppercase}
+.sticker .s4{font-family:var(--body); font-weight:600; font-style:italic; font-size:6.4cqw; max-width:72%}
+@media (max-width: 899px), (max-aspect-ratio: 5/4){
+  .pstage{display:flex; flex-direction:column; align-items:center}
+  .sticker{position:relative; top:auto; left:auto; width:min(230px, 62vw); margin-top:22px}
+}
+@keyframes pop{from{transform:rotate(-20deg) scale(.4); opacity:0} to{transform:rotate(11deg) scale(1); opacity:1}}
+
+/* text del projecte */
+.pjx{max-width:70ch; display:flex; flex-direction:column; gap:1.05em; font-size:1.06rem; margin-bottom:34px}
+.pjx p:first-child{font-size:1.2rem; line-height:1.5}
+.pjx a{color:var(--link); font-weight:600}
+.pjx .go{justify-content:flex-start; margin-top:6px}
+
+/* llibre per fullejar */
+.book{position:fixed; inset:0; z-index:60; display:grid; grid-template-rows:auto minmax(0,1fr) auto; color:#fff; background:radial-gradient(ellipse at 50% 38%, #24477a 0, #10284a 55%, #08172c 100%)}
+.book[hidden]{display:none!important}
+.bk-top{display:flex; align-items:center; gap:12px; padding:calc(8px + env(safe-area-inset-top,0px)) max(14px, env(safe-area-inset-right,0px)) 8px max(14px, env(safe-area-inset-left,0px))}
+.bk-top img{height:22px; width:auto; background:#fff; padding:4px 7px; border-radius:3px; box-sizing:content-box}
+.bk-top b{font-weight:600; font-size:.92rem; color:#c9dbf5; margin-right:auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.bk-b2{border:0; background:rgba(255,255,255,.1); color:#fff; width:42px; height:42px; border-radius:50%; display:grid; place-items:center; cursor:pointer; flex:none; font-size:1rem}
+.bk-b2:hover{background:rgba(255,255,255,.22)}
+.bk-b2[aria-pressed="true"]{background:#fff; color:#0b2e5c}
+.bk-b2:disabled{opacity:.3; cursor:default}
+.bk-b2 svg{width:20px; height:20px}
+.bk-stage{position:relative; overflow:hidden; display:grid; place-items:center; padding:10px 60px; touch-action:pan-y pinch-zoom}
+.bk-stage.zoomed{overflow:auto; place-items:start center; touch-action:auto}
+.bk-spread[hidden]{display:none}
+.bk-spread{position:relative; display:flex; perspective:2600px; margin:auto; cursor:pointer}
+.bk-pg{position:relative; background:#fff; box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.bk-pg canvas, .bk-leaf canvas{display:block; width:100%; height:100%}
+.bk-pg.blank{visibility:hidden}
+.two .bk-l::after, .two .bk-r::after{content:""; position:absolute; top:0; bottom:0; width:9%; pointer-events:none}
+.two .bk-l::after{right:0; background:linear-gradient(to left, rgba(0,0,0,.2), transparent)}
+.two .bk-r::after{left:0; background:linear-gradient(to right, rgba(0,0,0,.24), transparent)}
+.bk-leaf{position:absolute; top:0; transform-style:preserve-3d; z-index:3; display:none}
+.bk-leaf > div{position:absolute; inset:0; background:#fff; backface-visibility:hidden; -webkit-backface-visibility:hidden; overflow:hidden}
+.bk-leaf .bk-bk{transform:rotateY(180deg)}
+.bk-leaf > div::after{content:""; position:absolute; inset:0; background:linear-gradient(to right, rgba(0,0,0,.18), transparent 22%, transparent 80%, rgba(0,0,0,.08)); pointer-events:none}
+.bk-nav{position:absolute; top:50%; transform:translateY(-50%); z-index:5}
+.bk-nav.prev{left:max(8px, env(safe-area-inset-left,0px))} .bk-nav.next{right:max(8px, env(safe-area-inset-right,0px))}
+.bk-msg{position:absolute; inset:0; display:grid; place-items:center; text-align:center; padding:20px; color:#c9dbf5; z-index:4; pointer-events:none}
+.bk-msg a{pointer-events:auto; color:#0b2e5c; background:#fff; padding:9px 14px; border-radius:4px; font-weight:700; text-decoration:none; display:inline-block; margin-top:14px}
+.bk-bar{display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 10px; padding:8px max(14px, env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px, env(safe-area-inset-left,0px)); background:rgba(4,14,30,.45)}
+.bk-pn{display:flex; align-items:center; gap:6px; font-size:.92rem; color:#c9dbf5; white-space:nowrap}
+.bk-pn input{width:4.2ch; text-align:center; font-size:16px; padding:6px 2px; border:1px solid rgba(255,255,255,.3); background:rgba(255,255,255,.08); color:#fff; border-radius:4px}
+.bk-range{flex:1 1 200px; max-width:420px; accent-color:#ffc21a; min-width:120px}
+.bk-sep{width:1px; height:26px; background:rgba(255,255,255,.2)}
+.bk-grid{position:absolute; inset:0; z-index:8; overflow-y:auto; padding:18px max(18px, env(safe-area-inset-right,0px)) 30px; background:#081a33; display:grid; grid-template-columns:repeat(auto-fill, minmax(104px,1fr)); gap:16px 14px; align-content:start}
+.bk-grid[hidden]{display:none}
+.bk-grid button{justify-content:flex-end; border:0; background:none; color:#c9dbf5; cursor:pointer; padding:0; display:flex; flex-direction:column; gap:5px; align-items:center; font-size:.8rem}
+.bk-grid canvas{width:100%; max-height:150px; object-fit:contain; aspect-ratio:595 / 842; background:#fff; display:block; box-shadow:0 4px 12px rgba(0,0,0,.4); outline:3px solid transparent; outline-offset:2px}
+.bk-grid button:hover canvas, .bk-grid button[aria-current="page"] canvas{outline-color:#ffc21a}
+@media (max-width: 680px){ .bk-stage{padding:8px 10px} .bk-nav{display:none} .bk-sep{display:none} .bk-range{order:9; flex-basis:100%; max-width:none} .bk-top b{font-size:.84rem} }
+@media (prefers-reduced-motion: reduce){ .sticker{animation:none} .pwrap .poster{transition:none} }
+
+/* header */
+.top{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:var(--bg); border-bottom:3px solid var(--frame)}
+.top .wrap{display:flex; align-items:center; gap:28px; height:58px}
+.logo{display:flex; align-items:center; gap:9px; text-decoration:none; flex:none; padding:5px 8px; margin-left:-8px; background:#fff; border-radius:3px}
+.logo img{display:block; height:24px; width:auto; max-width:none}
+.logo .lp{height:17px}
+.nav{display:flex; gap:22px; margin-right:auto; overflow-x:auto; scrollbar-width:none}
+.nav a{text-decoration:none; font-weight:600; font-size:.95rem; color:var(--mute); padding:18px 0 16px; border-bottom:3px solid transparent; white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current="page"]{color:var(--ink); border-bottom-color:var(--frame)}
+.icon-btn{border:1px solid var(--rule); background:none; width:38px; height:38px; display:grid; place-items:center; cursor:pointer; flex:none}
+.icon-btn:hover{border-color:var(--ink)}
+
+main{padding-block:34px 70px}
+.intro{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:24px; align-items:end; margin-bottom:26px}
+.intro h1{font-size:clamp(2.2rem, 5.4vw, 4.2rem); font-weight:850; font-stretch:72%; letter-spacing:-.015em; text-transform:uppercase}
+.intro p{color:var(--mute); max-width:46ch}
+
+/* filters */
+.bar{display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; padding:12px 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule)}
+.seg{display:flex; border:1px solid var(--ink)}
+.seg button{border:0; background:none; padding:6px 12px; cursor:pointer; font-weight:600; font-size:.9rem; display:flex; align-items:center; gap:7px}
+.seg button + button{border-left:1px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink); color:var(--bg)}
+.seg .sq{width:10px; height:10px; background:var(--cy)}
+.bar label{display:flex; align-items:center; gap:8px; font-size:.9rem; color:var(--mute)}
+.bar select{border:1px solid var(--rule); background:var(--bg); padding:6px 8px; min-width:0; max-width:210px}
+.bar .count{margin-left:auto; font-size:.88rem; color:var(--mute)}
+.bar .reset{border:0; background:none; text-decoration:underline; cursor:pointer; color:var(--ink); font-size:.88rem}
+
+/* timetable */
+.tt{width:100%; border-collapse:collapse; table-layout:fixed}
+.tt th{font-family:var(--mono); font-weight:500; font-size:.74rem; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); text-align:left; padding:14px 14px 8px; border-bottom:1px solid var(--rule)}
+.tt th:first-child{width:118px}
+.tt td{border-bottom:1px solid var(--rule); vertical-align:top; padding:0; height:1px}
+.tt td + td{border-left:1px solid var(--rule)}
+.yr{display:flex; flex-direction:column; justify-content:space-between; height:100%; min-height:148px; padding:12px; background:var(--cy); color:var(--cy-ink)}
+.yr b{font-family:var(--display); font-weight:900; font-stretch:62%; font-size:3.4rem; line-height:.9}
+.yr span{font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em}
+.cell{display:grid; grid-template-columns:76px minmax(0,1fr); gap:14px; padding:14px; text-decoration:none; height:100%; min-height:148px}
+.cell:hover{background:var(--hover)}
+.cell:hover .nm{text-decoration:underline; text-underline-offset:3px}
+.cell.off{opacity:.22; pointer-events:none}
+.ph{width:76px; height:76px; background:#ffffff; border:1px solid var(--rule); display:grid; place-items:center; overflow:hidden; flex:none}
+.ph img{width:100%; height:100%; object-fit:contain; padding:5px}
+.ph svg{width:44px; height:44px; color:#111418}
+.ph.photo img{object-fit:cover; padding:0}
+.ph.blue img{filter:hue-rotate(185deg) saturate(1.3)}
+.cell .nm{display:block; font-family:var(--display); font-weight:800; font-stretch:85%; font-size:1.2rem; line-height:1.1}
+.cell .ds{font-size:.86rem; color:var(--mute); margin-top:4px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.cell .ft{display:block; font-size:.78rem; color:var(--mute); margin-top:8px}
+.cell .ft em{font-style:normal; color:var(--na); font-weight:700}
+.term-m{display:none}
+
+/* unit */
+.back{display:inline-block; font-size:.9rem; color:var(--mute); text-decoration:none; margin-bottom:18px}
+.back:hover{color:var(--ink)}
+.uh{display:grid; grid-template-columns:150px minmax(0,1fr); gap:28px; align-items:start; padding-bottom:24px; border-bottom:1px solid var(--ink)}
+.uh .ph{width:150px; height:150px}
+.uh .ph svg{width:80px; height:80px}
+.tag{display:inline-block; background:var(--cy); color:var(--cy-ink); font-weight:700; font-size:.78rem; padding:3px 8px; text-transform:uppercase; letter-spacing:.05em}
+.uh h1{font-size:clamp(1.9rem, 4vw, 3rem); font-weight:850; font-stretch:78%; margin:12px 0 10px}
+.uh .meta{color:var(--mute); font-size:.92rem}
+.uh nav{display:flex; justify-content:space-between; gap:18px; margin-top:14px; font-size:.9rem}
+.uh nav a{text-decoration:none; font-weight:600}
+.uh nav a:hover{text-decoration:underline}
+.uh nav a[aria-disabled="true"]{visibility:hidden}
+.tabs{display:flex; gap:26px; border-bottom:1px solid var(--rule); margin:4px 0 22px; overflow-x:auto; overflow-y:hidden; scrollbar-width:none}
+.tabs button{border:0; background:none; padding:14px 0 11px; font-weight:700; color:var(--mute); cursor:pointer; border-bottom:3px solid transparent; white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink); border-bottom-color:var(--cy)}
+.note{border-left:3px solid var(--na); padding:4px 0 4px 14px; margin-bottom:22px; font-size:.92rem; max-width:80ch}
+.note b{display:block; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; color:var(--na); margin-bottom:2px}
+h2.sec{font-size:.8rem; font-family:var(--body); font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--mute); margin:0 0 10px}
+
+/* sessions */
+.ses{border-top:1px solid var(--rule); scroll-margin-top:70px}
+.ses:last-child{border-bottom:1px solid var(--rule)}
+.ses > summary{list-style:none; cursor:pointer; display:grid; grid-template-columns:64px minmax(0,1fr) auto; gap:16px; align-items:baseline; padding:16px 4px}
+.ses > summary::-webkit-details-marker{display:none}
+.ses > summary:hover{background:var(--hover)}
+.n{font-family:var(--display); font-weight:900; font-stretch:62%; font-size:2.1rem; line-height:1; color:var(--cy-tx)}
+.ses h3{font-family:var(--body); font-size:1.08rem; font-weight:700; line-height:1.3}
+.ses .alt{font-size:.84rem; color:var(--mute); margin-top:2px}
+.ses .cnt{font-size:.84rem; color:var(--mute); white-space:nowrap}
+.sb{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:26px 34px; padding:2px 4px 26px 84px}
+.prose{display:flex; flex-direction:column; gap:10px; max-width:64ch}
+ul.li{margin:0; padding:0 0 0 18px; display:flex; flex-direction:column; gap:5px}
+ul.li li::marker{color:var(--cy-tx)}
+.empty{color:var(--mute); font-style:italic}
+.ext{display:block; color:var(--link); font-size:.86rem; word-break:break-all; margin-top:8px}
+
+/* materials list */
+.mats{grid-column:1 / -1}
+.mt{display:grid; grid-template-columns:46px minmax(0,1fr) auto; gap:12px; align-items:center; padding:9px 0; border-top:1px solid var(--rule)}
+.mt:last-child{border-bottom:1px solid var(--rule)}
+.ty{font-family:var(--mono); font-size:.68rem; text-align:center; padding:3px 0; border:1px solid var(--ink)}
+.mt .tn{font-weight:600; font-size:.94rem; min-width:0; overflow-wrap:anywhere}
+.mt .tn small{display:block; font-weight:400; color:var(--mute); font-size:.8rem}
+.acts{display:flex; gap:6px}
+.btn{border:1px solid var(--ink); background:var(--bg); padding:5px 11px; cursor:pointer; font-size:.86rem; font-weight:600; text-decoration:none; white-space:nowrap}
+.btn:hover{background:var(--ink); color:var(--bg)}
+.btn.pri{background:var(--ink); color:var(--bg)}
+.btn.pri:hover{opacity:.85}
+.unit-mats{margin-bottom:30px}
+.sol{color:var(--na); font-weight:700; font-size:.74rem; text-transform:uppercase; margin-left:8px}
+
+/* learning situation */
+.lead{font-size:1.12rem; max-width:72ch; margin-bottom:26px}
+.cols{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 40px}
+.blk{padding:18px 0; border-top:1px solid var(--rule)}
+.blk.w{grid-column:1 / -1}
+.blk:has(> h2.sec:only-child){display:none}
+ol.st{margin:0; padding-left:22px; display:flex; flex-direction:column; gap:6px}
+dl.kv{display:grid; grid-template-columns:max-content minmax(0,1fr); gap:6px 18px; margin:14px 0 0}
+dl.kv dt{font-weight:700} dl.kv dd{margin:0}
+
+/* rubrics */
+.legend{display:flex; flex-wrap:wrap; gap:16px; font-size:.86rem; margin-bottom:18px}
+.legend span{display:flex; align-items:center; gap:6px}
+.legend i{width:12px; height:12px; display:block; outline:1px solid var(--rule)}
+.rjump{display:flex; flex-wrap:wrap; gap:4px 16px; font-size:.88rem; margin-bottom:24px}
+.rjump a{color:var(--link)}
+.rb{margin-bottom:34px; scroll-margin-top:80px}
+.rb h3{font-family:var(--body); font-size:1.05rem; font-weight:700; margin-bottom:10px}
+.rb h3 span{font-weight:400; color:var(--mute); font-size:.88rem; margin-left:8px}
+.sc{overflow-x:auto}
+table.rt{border-collapse:collapse; width:100%; min-width:760px; font-size:.88rem}
+table.rt th, table.rt td{text-align:left; vertical-align:top; padding:9px 11px; border:1px solid var(--rule)}
+table.rt th{font-family:var(--mono); font-weight:500; font-size:.76rem}
+table.rt td:first-child{font-weight:700; width:19%}
+.c-ae{background:var(--ae-bg)} .c-an{background:var(--an-bg)} .c-as{background:var(--as-bg)} .c-na{background:var(--na-bg)}
+th.c-ae{color:var(--ae)} th.c-an{color:var(--an)} th.c-as{color:var(--as)} th.c-na{color:var(--na)}
+.rtg{margin-top:12px; border:0; background:none; padding:0; color:var(--link); cursor:pointer; text-decoration:underline; font-size:.9rem}
+
+/* materials page */
+.tools{display:grid; grid-template-columns:repeat(auto-fill, minmax(330px,1fr)); border-top:1px solid var(--rule); border-left:1px solid var(--rule)}
+.tool{display:grid; grid-template-columns:96px minmax(0,1fr); gap:16px; padding:18px; border-right:1px solid var(--rule); border-bottom:1px solid var(--rule)}
+.tool .ph{width:96px; height:96px}
+.tool h3{font-size:1.25rem; font-weight:800; font-stretch:85%}
+.tool .k{font-size:.8rem; color:var(--mute); margin:2px 0 8px}
+.tool p{font-size:.9rem; color:var(--mute)}
+.tool .us{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+.tool .us a{font-size:.78rem; font-weight:700; text-decoration:none; background:var(--cy); color:var(--cy-ink); padding:2px 7px}
+
+/* sabers / project / revisions */
+.cyc{display:grid; grid-template-columns:220px minmax(0,1fr) minmax(0,1fr); gap:0 32px; padding:24px 0; border-top:1px solid var(--ink)}
+.cyc h2{font-size:1.8rem; font-weight:850; font-stretch:72%; text-transform:uppercase}
+.cyc .g{font-size:.88rem; color:var(--mute); margin-top:8px}
+.cyc h3{font-size:1.4rem; font-weight:850; font-stretch:72%; margin-bottom:8px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap}
+.cyc h3 a{font-family:var(--body); font-size:.8rem; font-weight:600; color:var(--link)}
+.cyc ul{font-size:.92rem}
+.pj{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 40px}
+.steps{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); margin:4px 0 0; padding:0; list-style:none; counter-reset:s}
+.steps li{counter-increment:s; padding:10px 12px 0 0; font-size:.92rem}
+.steps li::before{content:counter(s); display:block; font-family:var(--display); font-weight:900; font-stretch:62%; font-size:1.8rem; line-height:1}
+.lv{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:12px}
+.lv div{padding:10px 12px; font-size:.88rem}
+.lv b{display:block; font-family:var(--mono)}
+.cred{font-size:.84rem; color:var(--mute); padding-left:18px; margin:0}
+.rv{display:grid; grid-template-columns:170px minmax(0,1fr); gap:20px; padding:14px 0; border-top:1px solid var(--rule)}
+.rv a{font-weight:700; text-decoration:none} .rv a:hover{text-decoration:underline}
+
+/* search & viewer */
+dialog{border:0; padding:0; background:var(--bg); color:var(--ink)}
+dialog::backdrop{background:rgba(10,12,15,.55)}
+#search{width:min(720px, calc(100vw - 24px)); max-height:80vh; margin-top:8vh; border:1px solid var(--ink)}
+.sin{display:flex; gap:10px; padding:12px 14px; border-bottom:1px solid var(--rule)}
+.sin input{flex:1; min-width:0; border:0; background:none; font-size:1.1rem; outline:none}
+.sres{overflow-y:auto; overflow-x:hidden; max-height:calc(80vh - 64px)}
+.sres a{display:block; padding:10px 14px; border-bottom:1px solid var(--rule); text-decoration:none}
+.sres a:hover, .sres a:focus{background:var(--hover)}
+.sres .k{display:block; font-family:var(--mono); font-size:.72rem; color:var(--mute)}
+.sres .h{font-weight:700; display:block}
+.sres .x{font-size:.86rem; color:var(--mute)}
+.sres mark{background:var(--ini); color:#111418}
+.hint{padding:16px 14px; color:var(--mute); font-size:.92rem}
+#viewer{width:100vw; height:100%; max-width:100vw; max-height:100%; margin:0}
+.vh{position:sticky; top:0; display:flex; gap:10px; align-items:center; padding:calc(10px + env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right,0px)) 10px max(16px, env(safe-area-inset-left,0px)); border-bottom:1px solid var(--ink); background:var(--bg); z-index:2}
+.vh b{margin-right:auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.vb{padding:20px 16px 40px; display:flex; flex-direction:column; align-items:center; gap:12px; background:var(--soft); min-height:calc(100% - 60px)}
+.vb canvas, .vb img, .vb video{max-width:min(100%, 980px); height:auto; background:#fff; box-shadow:0 0 0 1px var(--rule)}
+.vb .pg{font-family:var(--mono); font-size:.72rem; color:var(--mute)}
+.toast{position:fixed; left:50%; bottom:calc(20px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%); background:var(--ink); color:var(--bg); padding:9px 14px; font-size:.9rem; z-index:50}
+
+footer{padding-block:4px 26px; font-size:.84rem; color:var(--navy)}
+footer a{font-weight:600}
+footer .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px}
+
+@media (max-width: 860px){
+  .intro{grid-template-columns:minmax(0,1fr)}
+  .sb{grid-template-columns:minmax(0,1fr); padding-left:4px}
+  .cyc{grid-template-columns:minmax(0,1fr); gap:16px}
+  .pj, .cols{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 680px){
+  .top .wrap{gap:14px}
+  .nav{gap:16px}
+  .logo .lp{display:none}
+  .logo img{height:19px}
+  main.sheet{margin-top:12px; margin-bottom:16px; padding:20px 14px 40px; border-width:2px}
+  main.is-cover{margin-top:0}
+  .tt, .tt tbody, .tt tr, .tt td{display:block; width:100%; height:auto}
+  .tt thead{display:none}
+  .tt tr{border-bottom:1px solid var(--ink)}
+  .tt td{border:0!important; border-bottom:1px solid var(--rule)!important}
+  .yr{min-height:0; flex-direction:row; align-items:baseline; gap:10px; justify-content:flex-start}
+  .yr b{font-size:2.2rem}
+  .cell{min-height:0}
+  .term-m{display:block; font-family:var(--mono); font-size:.72rem; color:var(--mute); margin-bottom:2px}
+  .uh{grid-template-columns:84px minmax(0,1fr); gap:16px}
+  .uh .ph{width:84px; height:84px}
+  .uh .ph svg{width:48px; height:48px}
+  .ses > summary{grid-template-columns:44px minmax(0,1fr); gap:10px}
+  .ses .cnt{grid-column:2}
+  .n{font-size:1.7rem}
+  .mt{grid-template-columns:40px minmax(0,1fr)}
+  .mt .acts{grid-column:2}
+  .lv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rv{grid-template-columns:minmax(0,1fr); gap:4px}
+  .tools{grid-template-columns:minmax(0,1fr)}
+  .tool{grid-template-columns:72px minmax(0,1fr)}
+  .tool .ph{width:72px; height:72px}
+  .bar label{width:100%} .bar select{flex:1; max-width:none}
+}
+@media (prefers-reduced-motion: reduce){ *{transition:none!important} }
+</style>
+
+<div class="sky" aria-hidden="true"><svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="M-90.0 40.0 L-85.8 48.9 L-81.5 57.6 L-77.0 66.0 L-72.1 73.8 L-66.7 81.0 L-60.8 87.4 L-54.4 92.9 L-47.3 97.5 L-39.6 101.3 L-31.4 104.2 L-22.7 106.3 L-13.5 107.8 L-4.0 108.8 L5.7 109.5 L15.6 110.0 L25.4 110.6 L35.0 111.3 L44.4 112.5 L53.5 114.2 L62.0 116.7 L70.0 119.9 L77.4 124.0 L84.2 129.0 L90.5 134.9 L96.1 141.6 L101.3 149.0 L106.1 157.0 L110.5 165.6 L114.7 174.4 L118.9 183.3 L123.1 192.2 L127.5 200.8 L132.2 209.0 L137.2 216.5 L142.8 223.4 L148.9 229.4 L155.6 234.6 L162.9 238.9 L170.8 242.3 L179.2 244.9 L188.1 246.8 L197.5 248.1 L207.1 248.9 L216.9 249.5 L226.7 250.0 L236.5 250.6 L246.1 251.5 L255.3 252.9 L264.1 254.9 L272.5 257.7 L280.3 261.2 L287.4 265.7 L294.0 271.0 L300.0 277.2 L305.5 284.2 L310.5 291.9 L315.1 300.2 L319.5 308.8 L323.6 317.7 L327.8 326.6 L332.1 335.4 L336.6 343.9 L341.4 351.8 L346.6 359.1 L352.4 365.7 L358.7 371.4 L365.7 376.2 L373.2 380.1 L381.3 383.2 L390.0 385.5 L399.0 387.1 L408.5 388.2 L418.2 389.0 L428.0 389.5 L437.8 390.0 L447.6 390.7 L457.0 391.8 L466.1 393.4 L474.8 395.7 L482.9 398.8 L490.4 402.7 L497.4 407.5 L503.7 413.2 L509.5 419.7 L514.8 427.0 L519.6 434.9 L524.1 443.3 L528.4 452.1 L532.5 461.0 L536.7 469.9"/><path d="M-125.8 93.1 L-121.6 102.0 L-117.3 110.7 L-112.8 119.1 L-107.9 126.9 L-102.5 134.0 L-96.6 140.4 L-90.2 145.9 L-83.1 150.6 L-75.4 154.3 L-67.2 157.2 L-58.5 159.4 L-49.3 160.9 L-39.8 161.9 L-30.1 162.5 L-20.2 163.1 L-10.4 163.6 L-0.7 164.4 L8.6 165.6 L17.7 167.3 L26.2 169.7 L34.2 173.0 L41.6 177.1 L48.5 182.1 L54.7 187.9 L60.4 194.6 L65.5 202.1 L70.3 210.1 L74.7 218.6 L79.0 227.4 L83.1 236.4 L87.3 245.2 L91.7 253.8 L96.4 262.0 L101.5 269.6 L107.0 276.5 L113.1 282.5 L119.8 287.7 L127.1 292.0 L135.0 295.4 L143.4 298.0 L152.4 299.8 L161.7 301.1 L171.3 302.0 L181.1 302.5 L190.9 303.1 L200.7 303.7 L210.3 304.6 L219.5 306.0 L228.4 308.0 L236.7 310.7 L244.5 314.3 L251.7 318.7 L258.2 324.1 L264.2 330.3 L269.7 337.3 L274.7 345.0 L279.3 353.2 L283.7 361.9 L287.9 370.8 L292.0 379.7 L296.3 388.5 L300.8 396.9 L305.6 404.9 L310.8 412.2 L316.6 418.7 L323.0 424.4 L329.9 429.3 L337.4 433.2 L345.5 436.3 L354.2 438.6 L363.3 440.2 L372.7 441.3 L382.4 442.0 L392.2 442.5 L402.1 443.1 L411.8 443.8 L421.2 444.9 L430.3 446.5 L439.0 448.8 L447.1 451.8 L454.6 455.7 L461.6 460.5 L467.9 466.2 L473.7 472.7 L479.0 480.0 L483.8 488.0 L488.3 496.4 L492.6 505.2 L496.8 514.1 L500.9 523.0"/><path d="M-161.6 146.1 L-157.4 155.0 L-153.1 163.8 L-148.6 172.1 L-143.6 179.9 L-138.3 187.1 L-132.4 193.5 L-125.9 199.0 L-118.9 203.6 L-111.2 207.4 L-103.0 210.3 L-94.3 212.4 L-85.1 213.9 L-75.6 214.9 L-65.8 215.6 L-56.0 216.1 L-46.2 216.7 L-36.5 217.4 L-27.1 218.6 L-18.1 220.4 L-9.6 222.8 L-1.6 226.0 L5.8 230.1 L12.7 235.1 L18.9 241.0 L24.6 247.7 L29.7 255.1 L34.5 263.2 L38.9 271.7 L43.2 280.5 L47.3 289.4 L51.5 298.3 L55.9 306.9 L60.6 315.1 L65.7 322.6 L71.2 329.5 L77.3 335.6 L84.0 340.7 L91.3 345.0 L99.2 348.4 L107.7 351.0 L116.6 352.9 L125.9 354.2 L135.5 355.0 L145.3 355.6 L155.1 356.1 L164.9 356.7 L174.5 357.7 L183.7 359.0 L192.6 361.0 L200.9 363.8 L208.7 367.3 L215.9 371.8 L222.5 377.1 L228.5 383.3 L233.9 390.3 L238.9 398.0 L243.5 406.3 L247.9 414.9 L252.1 423.8 L256.2 432.8 L260.5 441.5 L265.0 450.0 L269.8 457.9 L275.1 465.2 L280.8 471.8 L287.2 477.5 L294.1 482.3 L301.6 486.3 L309.7 489.3 L318.4 491.6 L327.5 493.3 L336.9 494.4 L346.6 495.1 L356.4 495.6 L366.3 496.1 L376.0 496.9 L385.4 497.9 L394.5 499.5 L403.2 501.8 L411.3 504.9 L418.9 508.8 L425.8 513.6 L432.2 519.3 L437.9 525.8 L443.2 533.1 L448.0 541.0 L452.5 549.5 L456.8 558.2 L461.0 567.2 L465.2 576.1"/><path d="M1060.0 500.0 L1064.8 508.6 L1069.7 517.0 L1074.8 525.0 L1080.2 532.5 L1086.1 539.3 L1092.4 545.2 L1099.2 550.3 L1106.6 554.4 L1114.5 557.6 L1122.9 559.9 L1131.8 561.5 L1141.0 562.3 L1150.6 562.6 L1160.3 562.6 L1170.2 562.5 L1180.0 562.3 L1189.7 562.4 L1199.2 563.0 L1208.3 564.1 L1217.0 565.9 L1225.2 568.6 L1232.9 572.1 L1240.0 576.6 L1246.7 582.0 L1252.8 588.3 L1258.5 595.4 L1263.8 603.1 L1268.8 611.3 L1273.6 619.8 L1278.4 628.4 L1283.2 637.0 L1288.2 645.2 L1293.4 653.0 L1299.0 660.3 L1305.0 666.7 L1311.5 672.3 L1318.6 677.0 L1326.2 680.8 L1334.3 683.6 L1342.9 685.6 L1351.9 686.9 L1361.3 687.5 L1370.9 687.7 L1380.7 687.6 L1390.6 687.4 L1400.4 687.3 L1410.0 687.6 L1419.3 688.3 L1428.3 689.7 L1436.8 691.8 L1444.8 694.9 L1452.3 698.8 L1459.2 703.7 L1465.6 709.4 L1471.6 716.0 L1477.1 723.4 L1482.3 731.3 L1487.2 739.6 L1492.0 748.2 L1496.8 756.8 L1501.7 765.3 L1506.7 773.4 L1512.1 781.0 L1517.8 787.9 L1524.0 794.0 L1530.8 799.3 L1538.0 803.6 L1545.8 807.0 L1554.1 809.5 L1562.9 811.2 L1572.1 812.2 L1581.6 812.6 L1591.3 812.7 L1601.1 812.5 L1611.0 812.3 L1620.7 812.4 L1630.2 812.8 L1639.4 813.8 L1648.2 815.4 L1656.5 817.9 L1664.3 821.3 L1671.6 825.6 L1678.3 830.8 L1684.5 836.9 L1690.3 843.8 L1695.7 851.4 L1700.8 859.5 L1705.6 868.0 L1710.4 876.6 L1715.2 885.2"/><path d="M1028.0 555.4 L1032.8 564.0 L1037.7 572.4 L1042.8 580.4 L1048.2 587.9 L1054.1 594.7 L1060.4 600.6 L1067.2 605.7 L1074.6 609.8 L1082.5 613.0 L1090.9 615.4 L1099.8 616.9 L1109.0 617.7 L1118.6 618.1 L1128.3 618.1 L1138.2 617.9 L1148.0 617.8 L1157.7 617.9 L1167.2 618.4 L1176.3 619.5 L1185.0 621.3 L1193.2 624.0 L1200.9 627.5 L1208.0 632.0 L1214.7 637.5 L1220.8 643.7 L1226.5 650.8 L1231.8 658.5 L1236.8 666.7 L1241.6 675.2 L1246.4 683.8 L1251.2 692.4 L1256.2 700.7 L1261.4 708.5 L1267.0 715.7 L1273.0 722.1 L1279.5 727.7 L1286.6 732.4 L1294.2 736.2 L1302.3 739.0 L1310.9 741.0 L1319.9 742.3 L1329.3 742.9 L1338.9 743.1 L1348.7 743.0 L1358.6 742.8 L1368.4 742.8 L1378.0 743.0 L1387.3 743.7 L1396.3 745.1 L1404.8 747.3 L1412.8 750.3 L1420.3 754.2 L1427.2 759.1 L1433.6 764.8 L1439.6 771.4 L1445.1 778.8 L1450.3 786.7 L1455.2 795.0 L1460.0 803.6 L1464.8 812.2 L1469.7 820.7 L1474.7 828.8 L1480.1 836.4 L1485.8 843.3 L1492.0 849.5 L1498.8 854.7 L1506.0 859.0 L1513.8 862.4 L1522.1 864.9 L1530.9 866.6 L1540.1 867.6 L1549.6 868.0 L1559.3 868.1 L1569.1 867.9 L1579.0 867.8 L1588.7 867.8 L1598.2 868.2 L1607.4 869.2 L1616.2 870.9 L1624.5 873.3 L1632.3 876.7 L1639.6 881.0 L1646.3 886.3 L1652.5 892.4 L1658.3 899.3 L1663.7 906.8 L1668.8 914.9 L1673.6 923.4 L1678.4 932.0 L1683.2 940.6"/><path d="M996.0 610.9 L1000.8 619.5 L1005.7 627.9 L1010.8 635.9 L1016.2 643.3 L1022.1 650.1 L1028.4 656.1 L1035.2 661.1 L1042.6 665.2 L1050.5 668.5 L1058.9 670.8 L1067.8 672.3 L1077.0 673.2 L1086.6 673.5 L1096.3 673.5 L1106.2 673.3 L1116.0 673.2 L1125.7 673.3 L1135.2 673.8 L1144.3 674.9 L1153.0 676.7 L1161.2 679.4 L1168.9 683.0 L1176.0 687.5 L1182.7 692.9 L1188.8 699.2 L1194.5 706.2 L1199.8 713.9 L1204.8 722.1 L1209.6 730.6 L1214.4 739.3 L1219.2 747.8 L1224.2 756.1 L1229.4 763.9 L1235.0 771.1 L1241.0 777.6 L1247.5 783.2 L1254.6 787.9 L1262.2 791.6 L1270.3 794.5 L1278.9 796.5 L1287.9 797.7 L1297.3 798.3 L1306.9 798.5 L1316.7 798.4 L1326.6 798.2 L1336.4 798.2 L1346.0 798.4 L1355.3 799.2 L1364.3 800.5 L1372.8 802.7 L1380.8 805.7 L1388.3 809.6 L1395.2 814.5 L1401.6 820.3 L1407.6 826.9 L1413.1 834.2 L1418.3 842.1 L1423.2 850.5 L1428.0 859.0 L1432.8 867.7 L1437.7 876.1 L1442.7 884.2 L1448.1 891.8 L1453.8 898.7 L1460.0 904.9 L1466.8 910.1 L1474.0 914.5 L1481.8 917.9 L1490.1 920.4 L1498.9 922.0 L1508.1 923.0 L1517.6 923.5 L1527.3 923.5 L1537.1 923.4 L1547.0 923.2 L1556.7 923.2 L1566.2 923.7 L1575.4 924.6 L1584.2 926.3 L1592.5 928.8 L1600.3 932.1 L1607.6 936.4 L1614.3 941.7 L1620.5 947.8 L1626.3 954.7 L1631.7 962.3 L1636.8 970.4 L1641.6 978.8 L1646.4 987.4 L1651.2 996.0"/><path d="M1230.0 -120.0 L1231.7 -114.9 L1233.4 -109.8 L1235.2 -104.8 L1237.1 -100.0 L1239.1 -95.2 L1241.2 -90.6 L1243.5 -86.2 L1246.0 -82.0 L1248.7 -78.0 L1251.7 -74.3 L1254.8 -70.9 L1258.2 -67.7 L1261.9 -64.7 L1265.7 -62.1 L1269.8 -59.6 L1274.2 -57.5 L1278.7 -55.5 L1283.4 -53.7 L1288.2 -52.2 L1293.2 -50.7 L1298.3 -49.4 L1303.5 -48.2 L1308.7 -47.0 L1314.0 -45.9 L1319.2 -44.7 L1324.4 -43.5 L1329.5 -42.2 L1334.6 -40.8 L1339.4 -39.3 L1344.2 -37.6 L1348.7 -35.6 L1353.0 -33.5 L1357.2 -31.1 L1361.1 -28.5 L1364.7 -25.6 L1368.2 -22.4 L1371.4 -19.0 L1374.3 -15.3 L1377.1 -11.4 L1379.6 -7.2 L1382.0 -2.8 L1384.1 1.7 L1386.1 6.5 L1388.0 11.3 L1389.8 16.3 L1391.6 21.4 L1393.3 26.5 L1394.9 31.6 L1396.7 36.6 L1398.4 41.7 L1400.3 46.6 L1402.3 51.3 L1404.4 56.0 L1406.7 60.4 L1409.2 64.6 L1411.8 68.6 L1414.7 72.4 L1417.9 75.9 L1421.2 79.1 L1424.8 82.1 L1428.7 84.8 L1432.7 87.2 L1437.0 89.5 L1441.5 91.4 L1446.2 93.2 L1451.0 94.8 L1456.0 96.3 L1461.1 97.6 L1466.3 98.8 L1471.5 100.0 L1476.7 101.1 L1482.0 102.3 L1487.2 103.5 L1492.3 104.8 L1497.3 106.2 L1502.2 107.7 L1507.0 109.4 L1511.6 111.3 L1515.9 113.4 L1520.1 115.8 L1524.0 118.4 L1527.7 121.2 L1531.2 124.3 L1534.4 127.7 L1537.4 131.4 L1540.2 135.3 L1542.8 139.4 L1545.1 143.7 L1547.3 148.3 L1549.4 153.0"/><path d="M1187.2 -72.4 L1188.9 -67.3 L1190.6 -62.3 L1192.4 -57.3 L1194.2 -52.4 L1196.2 -47.6 L1198.4 -43.0 L1200.7 -38.6 L1203.2 -34.4 L1205.9 -30.5 L1208.9 -26.8 L1212.0 -23.3 L1215.4 -20.1 L1219.1 -17.2 L1222.9 -14.5 L1227.0 -12.1 L1231.3 -9.9 L1235.9 -7.9 L1240.6 -6.2 L1245.4 -4.6 L1250.4 -3.2 L1255.5 -1.9 L1260.7 -0.7 L1265.9 0.5 L1271.2 1.7 L1276.4 2.8 L1281.6 4.0 L1286.7 5.3 L1291.7 6.7 L1296.6 8.3 L1301.3 10.0 L1305.9 11.9 L1310.2 14.1 L1314.3 16.5 L1318.3 19.1 L1321.9 22.0 L1325.4 25.2 L1328.6 28.6 L1331.5 32.3 L1334.3 36.2 L1336.8 40.4 L1339.1 44.7 L1341.3 49.3 L1343.3 54.0 L1345.2 58.9 L1347.0 63.9 L1348.7 68.9 L1350.4 74.0 L1352.1 79.1 L1353.8 84.2 L1355.6 89.2 L1357.5 94.1 L1359.4 98.9 L1361.6 103.5 L1363.9 108.0 L1366.3 112.2 L1369.0 116.2 L1371.9 119.9 L1375.0 123.4 L1378.4 126.7 L1382.0 129.6 L1385.8 132.3 L1389.9 134.8 L1394.2 137.0 L1398.7 139.0 L1403.4 140.8 L1408.2 142.4 L1413.2 143.8 L1418.3 145.2 L1423.4 146.4 L1428.7 147.6 L1433.9 148.7 L1439.2 149.9 L1444.4 151.1 L1449.5 152.3 L1454.5 153.7 L1459.4 155.3 L1464.2 157.0 L1468.7 158.9 L1473.1 161.0 L1477.3 163.3 L1481.2 165.9 L1484.9 168.8 L1488.4 171.9 L1491.6 175.3 L1494.6 178.9 L1497.4 182.8 L1499.9 187.0 L1502.3 191.3 L1504.5 195.8 L1506.5 200.6"/><path d="M1144.4 -24.9 L1146.0 -19.8 L1147.8 -14.7 L1149.5 -9.7 L1151.4 -4.8 L1153.4 -0.1 L1155.6 4.5 L1157.9 8.9 L1160.4 13.1 L1163.1 17.1 L1166.0 20.8 L1169.2 24.3 L1172.6 27.5 L1176.2 30.4 L1180.1 33.1 L1184.2 35.5 L1188.5 37.7 L1193.0 39.6 L1197.7 41.4 L1202.6 43.0 L1207.6 44.4 L1212.7 45.7 L1217.9 46.9 L1223.1 48.1 L1228.3 49.2 L1233.6 50.4 L1238.8 51.6 L1243.9 52.9 L1248.9 54.3 L1253.8 55.8 L1258.5 57.6 L1263.0 59.5 L1267.4 61.6 L1271.5 64.0 L1275.4 66.7 L1279.1 69.6 L1282.5 72.7 L1285.7 76.2 L1288.7 79.8 L1291.4 83.8 L1294.0 87.9 L1296.3 92.3 L1298.5 96.9 L1300.5 101.6 L1302.4 106.5 L1304.2 111.5 L1305.9 116.5 L1307.6 121.6 L1309.3 126.7 L1311.0 131.8 L1312.8 136.8 L1314.6 141.7 L1316.6 146.5 L1318.7 151.1 L1321.0 155.5 L1323.5 159.7 L1326.2 163.7 L1329.1 167.5 L1332.2 171.0 L1335.6 174.2 L1339.2 177.2 L1343.0 179.9 L1347.1 182.4 L1351.4 184.6 L1355.9 186.6 L1360.5 188.3 L1365.4 190.0 L1370.4 191.4 L1375.4 192.7 L1380.6 193.9 L1385.8 195.1 L1391.1 196.3 L1396.3 197.4 L1401.5 198.6 L1406.7 199.9 L1411.7 201.3 L1416.6 202.8 L1421.3 204.5 L1425.9 206.4 L1430.3 208.5 L1434.4 210.9 L1438.4 213.5 L1442.1 216.3 L1445.5 219.5 L1448.8 222.9 L1451.8 226.5 L1454.6 230.4 L1457.1 234.5 L1459.5 238.9 L1461.7 243.4 L1463.7 248.1"/><path d="M-120.0 760.0 L-116.3 764.8 L-112.6 769.6 L-108.8 774.2 L-105.0 778.7 L-101.1 783.0 L-97.0 787.0 L-92.8 790.8 L-88.5 794.1 L-84.0 797.2 L-79.4 799.8 L-74.5 802.1 L-69.5 804.0 L-64.4 805.5 L-59.0 806.7 L-53.6 807.5 L-47.9 807.9 L-42.2 808.1 L-36.3 808.1 L-30.4 807.9 L-24.4 807.5 L-18.3 807.1 L-12.3 806.6 L-6.2 806.1 L-0.2 805.7 L5.7 805.5 L11.6 805.4 L17.3 805.6 L23.0 806.0 L28.5 806.8 L33.8 807.9 L39.0 809.3 L44.0 811.2 L48.9 813.4 L53.6 816.0 L58.1 819.0 L62.4 822.4 L66.6 826.0 L70.7 830.0 L74.6 834.3 L78.5 838.7 L82.2 843.4 L86.0 848.1 L89.7 852.9 L93.3 857.8 L97.1 862.5 L100.8 867.2 L104.6 871.7 L108.6 876.0 L112.6 880.1 L116.8 883.9 L121.1 887.3 L125.5 890.4 L130.2 893.1 L135.0 895.4 L139.9 897.3 L145.1 898.9 L150.4 900.1 L155.9 900.9 L161.5 901.5 L167.2 901.7 L173.0 901.7 L179.0 901.5 L185.0 901.1 L191.0 900.7 L197.1 900.2 L203.1 899.7 L209.1 899.3 L215.1 899.0 L221.0 898.9 L226.7 899.1 L232.4 899.5 L237.9 900.2 L243.3 901.3 L248.5 902.7 L253.5 904.5 L258.4 906.6 L263.1 909.2 L267.6 912.2 L272.0 915.5 L276.2 919.1 L280.3 923.1 L284.2 927.3 L288.1 931.7 L291.9 936.3 L295.6 941.1 L299.3 945.9 L303.0 950.7 L306.7 955.5 L310.5 960.2 L314.3 964.7"/><path d="M-146.0 818.5 L-142.3 823.3 L-138.6 828.1 L-134.9 832.7 L-131.0 837.2 L-127.1 841.5 L-123.0 845.5 L-118.9 849.2 L-114.5 852.6 L-110.0 855.6 L-105.4 858.3 L-100.6 860.6 L-95.6 862.5 L-90.4 864.0 L-85.1 865.1 L-79.6 865.9 L-74.0 866.4 L-68.2 866.6 L-62.4 866.6 L-56.4 866.3 L-50.4 866.0 L-44.4 865.5 L-38.3 865.0 L-32.3 864.6 L-26.3 864.2 L-20.3 863.9 L-14.5 863.9 L-8.7 864.0 L-3.0 864.5 L2.5 865.2 L7.8 866.3 L13.0 867.8 L18.0 869.6 L22.9 871.9 L27.5 874.5 L32.0 877.5 L36.4 880.8 L40.6 884.5 L44.6 888.5 L48.6 892.7 L52.4 897.2 L56.2 901.8 L59.9 906.6 L63.6 911.4 L67.3 916.2 L71.0 921.0 L74.8 925.7 L78.6 930.2 L82.5 934.5 L86.6 938.6 L90.7 942.3 L95.0 945.8 L99.5 948.8 L104.1 951.5 L108.9 953.9 L113.9 955.8 L119.1 957.4 L124.4 958.6 L129.8 959.4 L135.4 959.9 L141.2 960.2 L147.0 960.1 L152.9 959.9 L158.9 959.6 L165.0 959.1 L171.0 958.6 L177.1 958.2 L183.1 957.8 L189.1 957.5 L194.9 957.4 L200.7 957.5 L206.4 958.0 L211.9 958.7 L217.3 959.7 L222.5 961.1 L227.5 962.9 L232.4 965.1 L237.1 967.7 L241.6 970.6 L246.0 973.9 L250.2 977.6 L254.3 981.5 L258.2 985.7 L262.1 990.2 L265.9 994.8 L269.6 999.5 L273.3 1004.4 L277.0 1009.2 L280.7 1014.0 L284.4 1018.7 L288.2 1023.2"/><path d="M-172.1 876.9 L-168.4 881.8 L-164.7 886.5 L-160.9 891.2 L-157.1 895.7 L-153.1 899.9 L-149.1 904.0 L-144.9 907.7 L-140.6 911.1 L-136.1 914.1 L-131.4 916.8 L-126.6 919.1 L-121.6 920.9 L-116.4 922.5 L-111.1 923.6 L-105.6 924.4 L-100.0 924.9 L-94.3 925.1 L-88.4 925.0 L-82.5 924.8 L-76.5 924.4 L-70.4 924.0 L-64.4 923.5 L-58.3 923.0 L-52.3 922.6 L-46.4 922.4 L-40.5 922.3 L-34.7 922.5 L-29.1 922.9 L-23.6 923.7 L-18.2 924.8 L-13.0 926.3 L-8.0 928.1 L-3.2 930.3 L1.5 932.9 L6.0 935.9 L10.3 939.3 L14.5 943.0 L18.6 947.0 L22.6 951.2 L26.4 955.7 L30.2 960.3 L33.9 965.1 L37.6 969.9 L41.3 974.7 L45.0 979.5 L48.8 984.2 L52.6 988.7 L56.5 993.0 L60.5 997.0 L64.7 1000.8 L69.0 1004.2 L73.5 1007.3 L78.1 1010.0 L82.9 1012.3 L87.9 1014.3 L93.0 1015.8 L98.3 1017.0 L103.8 1017.9 L109.4 1018.4 L115.1 1018.6 L121.0 1018.6 L126.9 1018.4 L132.9 1018.0 L138.9 1017.6 L145.0 1017.1 L151.1 1016.6 L157.1 1016.2 L163.0 1016.0 L168.9 1015.9 L174.7 1016.0 L180.3 1016.4 L185.9 1017.1 L191.2 1018.2 L196.4 1019.6 L201.5 1021.4 L206.3 1023.6 L211.0 1026.1 L215.6 1029.1 L219.9 1032.4 L224.1 1036.0 L228.2 1040.0 L232.2 1044.2 L236.0 1048.7 L239.8 1053.3 L243.6 1058.0 L247.2 1062.8 L250.9 1067.7 L254.6 1072.4 L258.4 1077.1 L262.2 1081.7"/></svg></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inici" aria-label="Projecte RoboSTEAM, portada"><img class="lp" src="img/logo-projecte.png" alt="" width="294" height="60"><img src="img/logo-robosteam.png" alt="" width="828" height="120"></a>
+    <nav class="nav" aria-label="Seccions">
+      <a href="#inici" data-nav="inici">Portada</a>
+      <a href="#mapa" data-nav="mapa">Programació</a>
+      <a href="#materials" data-nav="materials">Materials</a>
+      <a href="#sabers" data-nav="sabers">Sabers</a>
+      <a href="#projecte" data-nav="projecte">Projecte</a>
+    </nav>
+    <button class="icon-btn" id="openSearch" type="button" aria-label="Cerca (tecla /)" title="Cerca (tecla /)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+</header>
+
+<main class="wrap sheet" id="app"><p class="empty">Carregant la programació…</p></main>
+
+<footer><div class="wrap"><span>Projecte RoboSTEAM · Raúl García Antolín · CC BY-NC-SA 4.0</span><a href="#projecte">Crèdits de les imatges</a></div></footer>
+
+<dialog id="search" aria-label="Cerca">
+  <div class="sin"><input id="q" type="search" placeholder="Busca: bucles, monedes, sensor de llum, Mart…" autocomplete="off" aria-label="Què busques?"><button class="btn" type="button" id="closeSearch">Tanca</button></div>
+  <div class="sres" id="results"></div>
+</dialog>
+
+<dialog id="viewer" aria-label="Visor de materials">
+  <div class="vh"><b id="vTitle"></b><button class="btn" type="button" id="vDl">Descarrega</button><button class="btn pri" type="button" id="vClose">Tanca</button></div>
+  <div class="vb" id="vBody"></div>
+</dialog>
+
+
+<div class="book" id="book" hidden role="dialog" aria-modal="true" aria-label="Programació RoboSTEAM per fullejar">
+  <div class="bk-top"><img src="img/logo-robosteam.png" alt="RoboSTEAM" width="828" height="120"><b>Programació didàctica · PDF</b><button class="bk-b2" type="button" id="bkClose" aria-label="Tanca" title="Tanca (Esc)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="bk-stage" id="bkStage">
+    <div class="bk-spread" id="bkSpread">
+      <div class="bk-pg bk-l" id="bkL"><canvas></canvas></div>
+      <div class="bk-pg bk-r" id="bkR"><canvas></canvas></div>
+      <div class="bk-leaf" id="bkLeaf"><div class="bk-fr"><canvas></canvas></div><div class="bk-bk"><canvas></canvas></div></div>
+    </div>
+    <button class="bk-b2 bk-nav prev" type="button" id="bkPrevS" aria-label="Pàgina anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="bk-b2 bk-nav next" type="button" id="bkNextS" aria-label="Pàgina següent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="bk-msg" id="bkMsg">Carregant la programació…</div>
+    <div class="bk-grid" id="bkGrid" hidden></div>
+  </div>
+  <div class="bk-bar">
+    <button class="bk-b2" type="button" id="bkFirst" aria-label="Primera pàgina" title="Primera pàgina"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6l-6 6 6 6M7 6v12"/></svg></button>
+    <button class="bk-b2" type="button" id="bkPrev" aria-label="Pàgina anterior" title="Anterior (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <label class="bk-pn" for="bkNum">Pàg. <input id="bkNum" type="text" inputmode="numeric" value="1" aria-label="Número de pàgina"> <span id="bkTot">/ –</span></label>
+    <button class="bk-b2" type="button" id="bkNext" aria-label="Pàgina següent" title="Següent (→)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="bk-b2" type="button" id="bkLast" aria-label="Última pàgina" title="Última pàgina"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l6 6-6 6M17 6v12"/></svg></button>
+    <input class="bk-range" id="bkRange" type="range" min="1" max="1" value="1" aria-label="Avança per les pàgines">
+    <span class="bk-sep" aria-hidden="true"></span>
+    <button class="bk-b2" type="button" id="bkGridB" aria-pressed="false" aria-label="Totes les pàgines" title="Totes les pàgines"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg></button>
+    <button class="bk-b2" type="button" id="bkZoom" aria-pressed="false" aria-label="Amplia" title="Amplia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M11 8v6M8 11h6"/></svg></button>
+    <button class="bk-b2" type="button" id="bkFull" aria-label="Pantalla completa" title="Pantalla completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button class="bk-b2" type="button" id="bkDl" aria-label="Descarrega el PDF" title="Descarrega el PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+  </div>
+</div>
+
+<script src="data.full.js"></script>
+<script>
+(function(){
+"use strict";
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = { get(k,d){ try{ const v = localStorage.getItem("robosteam:"+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem("robosteam:"+k, JSON.stringify(v)); }catch(e){} } };
+
+/* drawn fallbacks for tools without a free photo */
+const DRAW = {
+  robotis:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="10" r="4.2"/><circle cx="9" cy="10" r="1.3"/><path d="M9 3.8v1.5M9 14.7v1.5M2.8 10h1.5M13.7 10h1.5M4.6 5.6l1 1M12.4 13.4l1 1M4.6 14.4l1-1M12.4 6.6l1-1"/><circle cx="17" cy="16.5" r="3"/><circle cx="17" cy="16.5" r=".8"/></svg>',
+  legoessential:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="10" width="18" height="9"/><rect x="5.5" y="6.5" width="4" height="3.5"/><rect x="14.5" y="6.5" width="4" height="3.5"/></svg>',
+  toon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 19h18M5 19v-9M8.5 19v-9M5.5 9.5 11 5"/><circle cx="16" cy="8" r="2.2"/><path d="m14 13 6 6"/></svg>',
+  cospaces:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 9.5C3 8 4 7 5.5 7h13C20 7 21 8 21 9.5v5c0 1.5-1 2.5-2.5 2.5h-3.2l-2-2.4h-2.6l-2 2.4H5.5C4 17 3 16 3 14.5z"/><circle cx="8" cy="12" r="1.6"/><circle cx="16" cy="12" r="1.6"/></svg>',
+  visualneo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13"/><path d="M8 21h8M12 17v4M10 8l4 2.5-4 2.5z"/></svg>'
+};
+const TAGS = {"1-1":["Seqüències","Mesura i càlcul"],"1-2":["Seqüències"],"1-3":["Seqüències","Mesura i càlcul"],"2-1":["Seqüències","Mesura i càlcul"],"2-2":["Seqüències"],"2-3":["Seqüències","Mesura i càlcul","Narrativa"],"3-1":["Seqüències","Bucles","Condicionals","Esdeveniments","Depuració"],"3-2":["Circuits","Esdeveniments","Prototipatge","Depuració"],"3-3":["Mecanismes","Motors"],"4-1":["Motors","Sensors","Prototipatge","Depuració"],"4-2":["Mecanismes","Prototipatge","Depuració"],"4-3":["Seqüències","Bucles","Sensors","Mesura i càlcul"],"5-1":["Seqüències","Condicionals","Bucles","Variables","Depuració"],"5-2":["Realitat virtual","Esdeveniments","Variables","Bucles","Condicionals","Mesura i càlcul"],"5-3":["Narrativa","Esdeveniments","Depuració"],"6-1":["Motors","Sensors","Variables","Prototipatge"],"6-2":["Sensors","Variables","Bucles","Condicionals","Depuració"],"6-3":["Disseny 3D","Mesura i càlcul"]};
+const ALLTAGS = ["Seqüències","Bucles","Condicionals","Esdeveniments","Variables","Depuració","Sensors","Motors","Circuits","Mecanismes","Prototipatge","Mesura i càlcul","Narrativa","Realitat virtual","Disseny 3D"];
+const CYCLES = [{id:"inicial",nom:"Cicle inicial",curt:"Inicial",cursos:["1r","2n"]},{id:"mitja",nom:"Cicle mitjà",curt:"Mitjà",cursos:["3r","4t"]},{id:"superior",nom:"Cicle superior",curt:"Superior",cursos:["5è","6è"]}];
+const GOALS = {inicial:"Habilitats bàsiques de robòtica i programació: conceptes espacials, programació analògica i digital i planificació de seqüències, amb raonament lògic, treball en equip i autonomia.",mitja:"Algorismes com a programes, bucles, operadors i condicionals; circuits, sensors i motors; depuració de codi, prototips i física bàsica aplicada.",superior:"Programació per blocs amb funcions i variables, realitat virtual i augmentada, i projectes interactius que integren matemàtiques, ciència i tecnologia."};
+const SABKEY = {"1r":"PRIMER","2n":"SEGON","3r":"TERCER","4t":"QUART","5è":"CINQUÈ","6è":"SISÈ"};
+const LV = [["AE","Assoliment excel·lent","c-ae"],["AN","Assoliment notable","c-an"],["AS","Assoliment satisfactori","c-as"],["NA","No assoliment","c-na"]];
+const KIND = {pdf:"PDF", img:"IMG", docx:"DOCX", video:"VÍDEO", link:"WEB"};
+
+let D, U = {}, T = {};
+const app = $("#app");
+const tri = i => ["1r trimestre","2n trimestre","3r trimestre"][i];
+const triS = i => ["T1","T2","T3"][i];
+const lab = u => `${u.curs} · ${triS(u.tri)}`;
+function norm(s){ return (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
+function pic(id){
+  const t = T[id];
+  if(t && t.img) return `<span class="ph${id==="bluebot"?" blue":""}${/\.jpg$/.test(t.img)?" photo":""}"><img src="${esc(t.img)}" alt="${esc(t.nom)}" loading="lazy"></span>`;
+  return `<span class="ph" aria-hidden="true">${DRAW[id] || DRAW.toon}</span>`;
+}
+function sentence(s){
+  if(!s || s !== s.toUpperCase()) return s || "";
+  let o = s.toLowerCase().replace(/\s+/g," ").trim(); o = o[0].toUpperCase() + o.slice(1);
+  return o.replace(/(\.\s+|:\s+|\/\s+)([a-zàèéíòóúç])/g,(m,a,b)=>a+b.toUpperCase()).replace(/code\.org/gi,"Code.org").replace(/scratch/gi,"Scratch").replace(/genial\.ly/gi,"Genial.ly").replace(/micro:bit/gi,"micro:bit").replace(/\b3d\b/gi,"3D").replace(/lego/gi,"LEGO").replace(/cospaces/gi,"CoSpaces");
+}
+const li = a => a && a.length ? `<ul class="li">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : "";
+function setNav(n){ document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === n ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current")); }
+function countMats(u){ return u.materials.length + u.sessions.reduce((a,s)=>a+s.materials.length,0) + (u.extra ? u.extra.materials.length : 0); }
+
+function init(data){
+  D = data;
+  D.tools.forEach(t => T[t.id] = t);
+  D.units.forEach(u => { U[u.id] = u; u.tags = TAGS[u.id] || []; });
+  buildIndex();
+  addEventListener("hashchange", route); route();
+}
+function route(){
+  const h = (location.hash || "#inici").slice(1); let m;
+  const cov = h === "inici" || h === "llibre";
+  app.classList.toggle("is-cover", cov); app.classList.toggle("sheet", !cov);
+  if(h !== "llibre" && bookOpen()) closeBook(false);
+  if(h === "llibre"){ setNav("inici"); if(!app.querySelector(".cover")) viewCover(); openBook(); }
+  else if(h === "inici"){ setNav(h); viewCover(); }
+  else if((m = h.match(/^u-(\d-\d)(?:-s(\d+))?$/)) && U[m[1]]){ setNav("mapa"); viewUnit(U[m[1]], m[2] ? +m[2] : null); }
+  else if(h === "materials"){ setNav(h); viewTools(); }
+  else if(h === "sabers"){ setNav(h); viewSabers(); }
+  else if(h === "projecte"){ setNav(h); viewProject(); }
+  else { setNav("mapa"); viewMap(); }
+}
+const top0 = () => scrollTo({top:0});
+
+/* ---------- timetable ---------- */
+let F = store.get("f2", {cycle:"", tool:"", tag:""});
+const ok = u => (!F.cycle || u.cicle === F.cycle) && (!F.tool || u.eines.includes(F.tool)) && (!F.tag || u.tags.includes(F.tag));
+function viewMap(){
+  const used = D.tools.filter(t => D.units.some(u => u.eines.includes(t.id)));
+  const n = D.units.filter(ok).length;
+  app.innerHTML = `
+  <section class="intro"><h1>Robòtica de 1r a 6è</h1><p>Tria un curs i un trimestre per veure les sessions, els materials per imprimir i les rúbriques d'avaluació.</p></section>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Cicle"><button data-c="" aria-pressed="${!F.cycle}">Tots</button>${CYCLES.map(c=>`<button class="cy-${c.id}" data-c="${c.id}" aria-pressed="${F.cycle===c.id}"><i class="sq"></i>${c.curt}</button>`).join("")}</div>
+    <label for="fTool">Material <select id="fTool"><option value="">Tots</option>${used.map(t=>`<option value="${t.id}" ${F.tool===t.id?"selected":""}>${esc(t.nom)}</option>`).join("")}</select></label>
+    <label for="fTag">Concepte <select id="fTag"><option value="">Tots</option>${ALLTAGS.map(t=>`<option ${F.tag===t?"selected":""}>${esc(t)}</option>`).join("")}</select></label>
+    <span class="count">${n} de 18 unitats ${(F.cycle||F.tool||F.tag)?'· <button class="reset" id="reset">Treu filtres</button>':""}</span>
+  </div>
+  <table class="tt"><thead><tr><th>Curs</th><th>1r trimestre</th><th>2n trimestre</th><th>3r trimestre</th></tr></thead><tbody>
+  ${CYCLES.map(c => c.cursos.map(curs => `<tr class="cy-${c.id}"><td><div class="yr"><b>${curs}</b><span>${c.nom}</span></div></td>${[0,1,2].map(t => cell(D.units.find(u => u.curs===curs && u.tri===t))).join("")}</tr>`).join("")).join("")}
+  </tbody></table>`;
+  app.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { F.cycle = b.dataset.c; save(); });
+  $("#fTool").onchange = e => { F.tool = e.target.value; save(); };
+  $("#fTag").onchange = e => { F.tag = e.target.value; save(); };
+  const r = $("#reset"); if(r) r.onclick = () => { F = {cycle:"",tool:"",tag:""}; save(); };
+}
+function save(){ store.set("f2", F); viewMap(); }
+function cell(u){
+  const on = ok(u), m = countMats(u);
+  return `<td><a class="cell${on?"":" off"}" href="#u-${u.id}" ${on?"":'tabindex="-1" aria-hidden="true"'}>${pic(u.eines[0])}
+    <span style="min-width:0"><span class="term-m">${tri(u.tri)}</span><span class="nm">${esc(u.nom)}</span><span class="ds">${esc(u.sa.titol)}</span>
+    <span class="ft">${u.sessions.length}${u.extra?"+1":""} sessions${m?` · ${m} materials`:""}</span></span></a></td>`;
+}
+
+/* ---------- unit ---------- */
+let TAB = store.get("tab", "s");
+function viewUnit(u, open){
+  const i = D.units.indexOf(u), pv = D.units[i-1], nx = D.units[i+1];
+  if(open) TAB = "s";
+  const rc = u.rubriques.length + (u.extra ? u.extra.rubriques.length : 0);
+  app.innerHTML = `<a class="back" href="#mapa">← Tota la programació</a>
+  <section class="uh cy-${u.cicle}">${pic(u.eines[0])}
+    <div style="min-width:0"><span class="tag">${u.curs} · ${tri(u.tri)}</span>
+      <h1>${esc(u.sa.titol)}</h1>
+      <p class="meta">${u.eines.map(e=>esc(T[e].nom)).join(", ")} · ${u.sa.sessions_n || u.sessions.length} sessions · ${esc(u.sa.area)}</p>
+      <nav><a href="${pv?"#u-"+pv.id:"#mapa"}" aria-disabled="${!pv}">← ${pv?lab(pv)+" "+esc(pv.nom):""}</a><a href="${nx?"#u-"+nx.id:"#mapa"}" aria-disabled="${!nx}">${nx?lab(nx)+" "+esc(nx.nom):""} →</a></nav>
+    </div></section>
+  <div class="tabs cy-${u.cicle}" role="tablist">
+    <button role="tab" data-t="s" aria-selected="${TAB==="s"}">Sessions i materials</button>
+    <button role="tab" data-t="sa" aria-selected="${TAB==="sa"}">Situació d'aprenentatge</button>
+    <button role="tab" data-t="r" aria-selected="${TAB==="r"}">Rúbriques (${rc})</button>
+  </div><section id="tb" class="cy-${u.cicle}"></section>`;
+  app.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { TAB = b.dataset.t; store.set("tab", TAB); app.querySelectorAll("[data-t]").forEach(x => x.setAttribute("aria-selected", x===b)); tab(u); });
+  tab(u, open);
+  if(!open) top0();
+}
+function tab(u, open){
+  const b = $("#tb");
+  const notes = "";
+  if(TAB === "sa") b.innerHTML = notes + sa(u.sa) + (u.extra ? `<h2 style="font-size:1.6rem;font-stretch:78%;margin:34px 0 14px">${esc(u.extra.titol)}</h2>` + sa(u.extra.sa) : "");
+  else if(TAB === "r") b.innerHTML = rubs(u);
+  else b.innerHTML = notes + (u.materials.length ? `<div class="unit-mats"><h2 class="sec">Materials de tota la unitat</h2>${mats(u.materials)}</div>` : "") + `<h2 class="sec">Sessions</h2>` + sessions(u);
+  wire(b, u);
+  if(open){ const d = b.querySelector(`details[data-s="${open}"]`); if(d){ d.open = true; setTimeout(() => d.scrollIntoView({block:"start"}), 30); } }
+}
+function wire(b, u){
+  b.querySelectorAll("[data-view]").forEach(x => x.onclick = () => view(item(x.dataset.view)));
+  b.querySelectorAll("[data-dl]").forEach(x => x.onclick = () => download(item(x.dataset.dl)));
+  b.querySelectorAll(".rtg").forEach(x => x.onclick = () => { const n = x.nextElementSibling; n.hidden = !n.hidden; x.textContent = n.hidden ? "Mostra la rúbrica d'aquesta sessió" : "Amaga la rúbrica"; });
+  b.querySelectorAll("details.ses").forEach(d => d.ontoggle = () => { if(d.open) history.replaceState(null, "", `#u-${u.id}-s${d.dataset.s}`); });
+  b.querySelectorAll("[data-jump]").forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if(el) el.scrollIntoView({block:"start"}); });
+}
+const REG = []; const item = i => REG[+i];
+function reg(m){ REG.push(m); return REG.length - 1; }
+function size(b){ return b > 1048576 ? (b/1048576).toFixed(1).replace(".",",") + " MB" : Math.max(1, Math.round(b/1024)) + " kB"; }
+function mats(list){
+  return `<div>${list.map(m => {
+    const k = reg(m);
+    const sub = m.kind === "link" ? "Enllaç extern" : (m.page ? `${KIND[m.kind]} · pàgina ${m.page}` : `${KIND[m.kind]} · ${size(m.bytes)}`);
+    const acts = m.kind === "link" ? `<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">Obre</a>`
+      : m.kind === "docx" ? `<button class="btn pri" data-dl="${k}">Descarrega</button>`
+      : `<button class="btn" data-view="${k}">Consulta</button><button class="btn pri" data-dl="${k}">Descarrega</button>`;
+    const nm = m.name.charAt(0).toUpperCase() + m.name.slice(1);
+    return `<div class="mt"><span class="ty">${KIND[m.kind]}</span><span class="tn">${esc(nm)}${m.solucio?'<span class="sol">solució</span>':""}<small>${sub}</small></span><span class="acts">${acts}</span></div>`;
+  }).join("")}</div>`;
+}
+function srub(u, i){ const it = u.rubriques.filter(r => !r.general), mp = {"5-1":[0,1,2,2,3]}[u.id]; return it[mp ? mp[i] : i] || null; }
+function sesCard(u, s, n, label, rub){
+  const dv = s.dev, words = x => new Set(norm(x).split(" ").filter(w => w.length > 3));
+  const dt = dv ? sentence(dv.titol) : "", a = words(dt), b2 = words(s.titol), sh = [...a].filter(w => b2.has(w)).length;
+  const alt = dv && sh / Math.max(1, Math.min(a.size, b2.size)) < .34;
+  const act = !dv && u.sa.activitats ? u.sa.activitats.find(x => norm(x).startsWith(norm(s.titol.split("(")[0].split(":")[0]).slice(0,8))) : null;
+  const nm = s.materials ? s.materials.length : 0;
+  return `<details class="ses" data-s="${n}"><summary><span class="n">${label}</span><span style="min-width:0"><h3>${esc(s.titol)}</h3>${alt?`<p class="alt">Al desenvolupament: ${esc(dt)}</p>`:""}</span><span class="cnt">${nm?nm+" material"+(nm>1?"s":""):"—"}</span></summary>
+    <div class="sb">
+      <div><h2 class="sec">Què es fa</h2>${dv ? `<div class="prose">${dv.desc.map(p=>`<p>${esc(p)}</p>`).join("")}</div>${dv.links.map(l=>`<a class="ext" href="${esc(l)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}`
+        : act ? `<div class="prose"><p>${esc(act)}</p>${nm?`<p class="small">El detall és a la fitxa de la sessió, a sota.</p>`:""}</div>` : (nm ? `<p>Trobaràs el desenvolupament a la fitxa de la sessió, a sota.</p>` : `<p>${esc(s.titol)}.</p>`)}</div>
+      <div><h2 class="sec">Objectius</h2>${dv ? li(dv.objectius) : `<p class="empty">Els de la situació d'aprenentatge.</p>`}
+        ${rub ? `<button class="rtg" type="button">Mostra la rúbrica d'aquesta sessió</button><div hidden style="margin-top:10px">${table(rub)}</div>` : ""}</div>
+      ${nm ? `<div class="mats"><h2 class="sec">Materials de la sessió</h2>${mats(s.materials)}</div>` : ""}
+    </div></details>`;
+}
+function sessions(u){
+  let h = u.sessions.map((s,i) => sesCard(u, s, i+1, String(i+1).padStart(2,"0"), srub(u,i))).join("");
+  if(u.extra) h += sesCard(u, {titol:u.extra.titol, dev:u.extra.dev, materials:u.extra.materials}, 99, "+", u.extra.rubriques[0]);
+  return h;
+}
+function sa(s){
+  return `<p class="lead">${esc(s.descripcio)}</p><div class="cols">
+  <div class="blk"><h2 class="sec">Competències específiques</h2>${li(s.competencies_especifiques)}</div>
+  <div class="blk"><h2 class="sec">Competències transversals</h2>${li(s.competencies_transversals)}</div>
+  <div class="blk"><h2 class="sec">Objectius d'aprenentatge</h2>${li(s.objectius)}</div>
+  <div class="blk"><h2 class="sec">Sabers</h2>${li(s.sabers)}</div>
+  <div class="blk w"><h2 class="sec">Desenvolupament</h2>${(s.estructura||[]).length > 1 ? `<ol class="st">${s.estructura.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>` : `<p>${esc((s.estructura||[])[0]||"")}</p>`}
+    <dl class="kv"><dt>Recursos</dt><dd>${esc(s.recursos)}</dd><dt>Metodologia</dt><dd>${esc(s.metodologia)}</dd><dt>Àrees</dt><dd>${esc(s.area)}</dd></dl></div>
+  <div class="blk"><h2 class="sec">Activitats d'aprenentatge i d'avaluació</h2>${li(s.activitats)}</div>
+  <div class="blk"><h2 class="sec">Criteris d'avaluació</h2>${li(s.criteris)}</div></div>`;
+}
+const table = r => `<div class="sc"><table class="rt"><thead><tr><th>Criteri</th>${LV.map(l=>`<th class="${l[2]}" title="${l[1]}">${l[0]}</th>`).join("")}</tr></thead><tbody>${r.rows.map(x=>`<tr><td>${esc(x.criteri)}</td>${LV.map(l=>`<td class="${l[2]}">${esc(x[l[0]])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+function rname(r){ return sentence(r.titol.replace(/^Rúbrica d'Avaluació General per a (l'Activitat|Activitats|l'activitat)\s*/i,"General · ").replace(/^RÚBRICA D’AVALUACIÓ FINAL\s*-\s*/i,"Final · ").replace(/\s*-\s*$/,"").replace(/["“”]/g,"")); }
+function rubs(u){
+  const all = u.rubriques.concat(u.extra ? u.extra.rubriques.map(r => ({...r, titol:"Vol del dron · " + r.titol})) : []);
+  const o = all.filter(r=>r.general).concat(all.filter(r=>!r.general));
+  return `${u.cicle==="inicial"?`<div class="note" style="border-color:var(--mute)"><b style="color:var(--mute)">Cicle inicial</b>El document té una sola rúbrica general per curs, comuna als tres trimestres de ${u.curs}.</div>`:""}
+  <div class="legend">${LV.map(l=>`<span><i class="${l[2]}"></i><b>${l[0]}</b> ${l[1]}</span>`).join("")}</div>
+  <div class="rjump">${o.map((r,i)=>`<a href="#" data-jump="rb${i}">${esc(rname(r))}</a>`).join("")}</div>
+  ${o.map((r,i)=>`<article class="rb" id="rb${i}"><h3>${esc(rname(r))}<span>${r.general?"rúbrica general":"rúbrica de sessió"} · ${r.rows.length} criteris</span></h3>${table(r)}</article>`).join("")}`;
+}
+
+/* ---------- viewer & downloads ---------- */
+const dlg = $("#viewer"); let CUR = null;
+function toast(t){ const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 3200); }
+function fname(m){ const ext = m.path.split(".").pop(); return (m.page ? m.path.split("/").pop().replace(/\.[^.]+$/,"") : m.name).replace(/[\\/:*?"<>|]/g,"") + "." + ext; }
+async function download(m){
+  const dl = window.claude && typeof window.claude.use === "function" ? await window.claude.use("downloads").catch(()=>null) : null;
+  if(dl){
+    try{ const blob = await (await fetch(m.path)).blob(); const r = await dl.save({filename:fname(m), data:blob}); if(r && r.status === "saved") toast("Descarregat: " + fname(m)); }
+    catch(e){ if(!e || e.code !== "declined") toast("No s'ha pogut descarregar. Torna-ho a provar."); }
+    return;
+  }
+  const a = document.createElement("a"); a.href = m.path; a.download = fname(m); document.body.appendChild(a); a.click(); a.remove();
+}
+let pdfReady = null;
+function loadPdfJs(){
+  if(pdfReady) return pdfReady;
+  const add = src => new Promise((ok, ko) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); });
+  const base = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+  pdfReady = add(base + "pdf.min.js").then(() => add(base + "pdf.worker.min.js")).then(() => window.pdfjsLib);
+  pdfReady.catch(() => { pdfReady = null; });
+  return pdfReady;
+}
+async function view(m){
+  CUR = m; $("#vTitle").textContent = m.name; const body = $("#vBody"); body.innerHTML = `<p class="pg">Carregant…</p>`;
+  if(!dlg.open) dlg.showModal();
+  if(m.kind === "img"){ body.innerHTML = `<img src="${esc(m.path)}" alt="${esc(m.name)}">`; return; }
+  if(m.kind === "video"){ body.innerHTML = `<video src="${esc(m.path)}" controls playsinline></video>`; return; }
+  try{
+    const lib = await loadPdfJs();
+    const buf = await (await fetch(m.path)).arrayBuffer();
+    const pdf = await lib.getDocument({data:buf, isEvalSupported:false}).promise;
+    if(CUR !== m) return;
+    body.innerHTML = "";
+    const w = Math.min(980, body.clientWidth - 32);
+    const pages = m.page ? [m.page] : Array.from({length:pdf.numPages}, (_, i) => i + 1);
+    if(m.page && pdf.numPages > 1){ const p = document.createElement("p"); p.className = "pg"; p.textContent = `Pàgina ${m.page} de ${pdf.numPages} del document de la unitat`; body.appendChild(p); }
+    for(const n of pages){
+      if(CUR !== m || !dlg.open) return;
+      const page = await pdf.getPage(n), v1 = page.getViewport({scale:1}), sc = (w / v1.width) * Math.min(2, devicePixelRatio || 1);
+      const vp = page.getViewport({scale:sc}), c = document.createElement("canvas");
+      c.width = vp.width; c.height = vp.height; c.style.width = w + "px";
+      body.appendChild(c);
+      if(!m.page){ const l = document.createElement("p"); l.className = "pg"; l.textContent = `${n} / ${pdf.numPages}`; body.appendChild(l); }
+      await page.render({canvasContext:c.getContext("2d"), viewport:vp}).promise;
+    }
+  }catch(e){
+    body.innerHTML = `<p class="hint">No s'ha pogut mostrar el document aquí. <a class="btn" href="${esc(m.path)}${m.page?"#page="+m.page:""}" target="_blank" rel="noopener">Obre'l en una pestanya</a></p>`;
+  }
+}
+$("#vClose").onclick = () => dlg.close();
+$("#vDl").onclick = () => CUR && download(CUR);
+dlg.addEventListener("close", () => { CUR = null; $("#vBody").innerHTML = ""; });
+
+/* ---------- other views ---------- */
+function viewTools(){
+  app.innerHTML = `<section class="intro"><h1>Materials</h1><p>Robots, plaques i entorns de programació del projecte, i a quines unitats es fan servir.</p></section>
+  <div class="tools">${D.tools.map(t => { const us = D.units.filter(u => u.eines.includes(t.id));
+    return `<article class="tool">${pic(t.id)}<div style="min-width:0"><h3>${esc(t.nom)}</h3><p class="k">${esc(t.tipus)}</p><p>${esc(t.desc)}</p>
+      <div class="us">${us.length ? us.map(u=>`<a class="cy-${u.cicle}" href="#u-${u.id}">${lab(u)}</a>`).join("") : `<span class="small">Citat als recursos, sense unitat</span>`}</div></div></article>`; }).join("")}</div>`;
+  top0();
+}
+function viewSabers(){
+  app.innerHTML = `<section class="intro"><h1>Sabers</h1><p>La progressió de continguts de cada curs, tal com la recull el projecte.</p></section>
+  ${CYCLES.map(c => `<section class="cyc cy-${c.id}"><div><span class="tag">${c.curt}</span><h2 style="margin-top:10px">${c.nom}</h2><p class="g">${esc(GOALS[c.id])}</p></div>
+    ${c.cursos.map(k => `<div><h3>${k} ${D.units.filter(u=>u.curs===k).map(u=>`<a href="#u-${u.id}">${triS(u.tri)} ${esc(u.nom)}</a>`).join("")}</h3>${li(D.sabers[SABKEY[k]])}</div>`).join("")}</section>`).join("")}`;
+  top0();
+}
+function viewProject(){
+  app.innerHTML = `<section class="intro"><h1>El projecte</h1><p>Què pretén RoboSTEAM, per què el fem i com s'organitza la programació de 1r a 6è.</p></section>
+  <div class="pjx">
+    <p>RoboSTEAM és una programació didàctica de robòtica educativa, programació i pensament computacional per a tota l'Educació Primària, de primer a sisè. El que pretén és que l'alumnat conegui les bases de la programació i del llenguatge computacional des de l'inici de l'etapa, amb una gradació de continguts trimestre a trimestre que l'ajudi a interioritzar i posar en pràctica les capacitats de la competència digital, sempre com a suport del treball que es fa a l'aula.</p>
+    <p>Al mateix temps, vol que els infants descobreixin, des de ben petits, la importància de crear: que prenguin consciència del que són capaços de fer i apliquin el que aprenen en situacions útils i reals de la seva vida quotidiana.</p>
+    <p>El perquè neix d'una realitat que tots veiem. La tecnologia és present a tot arreu i les noves generacions hi viuen immerses des que neixen, però sovint la fan servir de manera lúdica, consumista i poc pedagògica. El projecte vol girar aquesta dinàmica perquè la relació amb la tecnologia sigui formadora, reflexiva i útil, fomenti la creativitat i el pensament crític i permeti a l'alumnat passar de consumidor de tecnologia a creador.</p>
+    <p>Aquesta intenció s'emmarca en la LOMLOE i en el nou currículum, que és el que recullen els primers apartats del document. El pensament computacional apareix ja a l'Educació Infantil i, a Primària, a les àrees de Coneixement del medi i de Matemàtiques dels tres cicles. Dins la competència digital, la CD5 inclou expressament el desenvolupament de solucions digitals i la robòtica educativa. El document també explica per què val la pena treballar-ho a l'escola: afavoreix un aprenentatge STEAM més profund, el raonament lògic, la resolució de problemes, la creativitat, el treball en equip i la igualtat d'oportunitats, perquè ajuda a reduir la bretxa digital.</p>
+    <p>La manera de fer-ho es basa en reptes i projectes. El treball és interdisciplinari i es coordina amb els tutors i tutores, de manera que lligui amb la resta d'àrees i amb el projecte educatiu del centre. Cada grup fa tres propostes al llarg del curs, una per trimestre, i els aprenentatges s'acumulen d'un curs a l'altre: es parteix de l'alfabetització digital i s'arriba a conceptes de programació, electricitat, propietats dels materials, lògica, física o engranatges.</p>
+    <p>Les sessions es fan amb mig grup, de 12 a 14 alumnes, organitzats en equips heterogenis de quatre com a màxim i amb rols de treball rotatius. El docent presenta un concepte, el contextualitza i el planteja com un repte. A partir d'aquí, l'alumnat treballa de manera autònoma: cerca, prova, s'equivoca i corregeix amb l'ajuda dels companys, mentre el docent fa de guia i només orienta quan cal.</p>
+    <p>L'avaluació dona per vàlides totes les solucions d'un repte i valora com són d'eficients, simples i efectives. Cada proposta comença amb una avaluació inicial. Després, el docent fa un seguiment continuat amb graelles i l'alumnat s'autoavalua i coavalua el grup amb rúbriques, cosa que afavoreix l'autoregulació i l'esperit crític.</p>
+    <p>Tot passa a l'aula de robòtica, un espai inspirat en la cultura maker i en la idea d'aprendre fent. És un espai obert, amb quatre zones de treball, ordinadors i portàtils i armaris amb eines, kits de robòtica i una impressora 3D. L'ecologia i el reciclatge hi són presents en totes les propostes, perquè es reutilitza i es repara material. A més, la feina de l'alumnat es mostra fora de l'aula, en fires, setmanes de la ciència i la mostra anual de robòtica de l'escola.</p>
+    <p>Després d'aquesta justificació, el document recull els <a href="#materials">robots, plataformes i entorns de programació</a> que es fan servir, de la Bee-Bot i ScratchJr fins a micro:bit, CoSpaces o Tinkercad. També hi trobareu la <a href="#sabers">seqüència general de sabers</a> de cada cicle i curs, la <a href="#mapa">programació trimestral i el desenvolupament de les sessions</a> de cada cicle i, per acabar, les rúbriques d'avaluació, que en aquesta web es consulten dins de cada unitat.</p>
+    <nav class="go" aria-label="Document"><a class="pri" href="#llibre">Fulleja la programació en PDF</a><a href="#mapa">Veure la programació</a></nav>
+  </div>
+  <div class="pj">
+    <div class="blk"><h2 class="sec">Autor</h2><p>Raúl García Antolín · <span style="user-select:all">rgarci95@xtec.cat</span></p></div>
+    <div class="blk"><h2 class="sec">Crèdits de les imatges</h2><ul class="cred">${(D.credits||[]).map(c=>`<li>${esc(T[c.id]?T[c.id].nom:c.id)}: ${esc(c.author)}, ${esc(c.license)}, <a href="${esc(c.source)}" target="_blank" rel="noopener">Wikimedia Commons</a></li>`).join("")}<li>Roboreptes: il·lustració dels materials del projecte.</li></ul></div>
+  </div>`;
+  top0();
+}
+/* ---------- llibre per fullejar ---------- */
+const BOOK = {path:"materials/projecte-robosteam.pdf", name:"Projecte RoboSTEAM", kind:"pdf"};
+const bkEl = $("#book"), bkStage = $("#bkStage"), bkSpread = $("#bkSpread"), bkLeaf = $("#bkLeaf"), bkGrid = $("#bkGrid");
+const BK = {pdf:null, n:0, p:store.get("bookp", 1), two:true, zoom:1, busy:false, ratios:[], views:[], vi:0, pw:0, cache:new Map(), loading:null, gridBuilt:false};
+const bookOpen = () => !bkEl.hidden;
+const RM = matchMedia("(prefers-reduced-motion: reduce)");
+const bkRatio = n => BK.ratios[n] || 1.4142;
+const bkLand = n => bkRatio(n) < 1;
+/* Pàgines verticals: de dues en dues (la coberta sola). Pàgines horitzontals: una a una. */
+function bkBuildViews(){
+  const v = [];
+  if(!BK.two){ for(let i = 1; i <= BK.n; i++) v.push([i]); }
+  else {
+    let i = 1;
+    if(!bkLand(1)){ v.push([0, 1]); i = 2; }
+    while(i <= BK.n){
+      if(bkLand(i)){ v.push([i]); i++; }
+      else if(i + 1 <= BK.n && !bkLand(i + 1)){ v.push([i, i + 1]); i += 2; }
+      else { v.push([i, 0]); i++; }
+    }
+  }
+  BK.views = v;
+}
+const bkViewOf = p => Math.max(0, BK.views.findIndex(v => v.includes(p)));
+const bkReal = v => v.filter(n => n >= 1 && n <= BK.n);
+function bkRender(n, w){
+  const dpr = Math.min(2, devicePixelRatio || 1), px = Math.round(w * dpr), key = n + "@" + px;
+  if(BK.cache.has(key)){ const v = BK.cache.get(key); BK.cache.delete(key); BK.cache.set(key, v); return v; }
+  const job = BK.pdf.getPage(n).then(pg => { const v1 = pg.getViewport({scale:1}), vp = pg.getViewport({scale:px / v1.width}); const c = document.createElement("canvas"); c.width = Math.round(vp.width); c.height = Math.round(vp.height); return pg.render({canvasContext:c.getContext("2d"), viewport:vp}).promise.then(() => c); });
+  BK.cache.set(key, job); job.catch(() => BK.cache.delete(key));
+  while(BK.cache.size > 12) BK.cache.delete(BK.cache.keys().next().value);
+  return job;
+}
+async function bkPaint(box, n){
+  const cv = box.querySelector("canvas");
+  if(n < 1 || n > BK.n){ box.classList.add("blank"); return; }
+  box.classList.remove("blank");
+  const src = await bkRender(n, BK.pw);
+  cv.width = src.width; cv.height = src.height; cv.getContext("2d").drawImage(src, 0, 0);
+}
+function bkStageSize(){
+  const r = bkStage.getBoundingClientRect(), cs = getComputedStyle(bkStage);
+  return [r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), r.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)];
+}
+/* Mida de la vista: retorna {two, pw, ph} */
+function bkGeom(view){
+  const [W, H] = bkStageSize(), two = view.length === 2;
+  const r = Math.max(...bkReal(view).map(bkRatio));
+  const pw = Math.max(120, Math.floor(Math.min(two ? W / 2 : W, H / r) * BK.zoom));
+  return {two, pw, ph:Math.round(pw * r)};
+}
+function bkLayout(view){
+  const g = bkGeom(view);
+  BK.pw = g.pw;
+  bkSpread.classList.toggle("two", g.two);
+  bkSpread.style.width = (g.two ? g.pw * 2 : g.pw) + "px"; bkSpread.style.height = g.ph + "px";
+  $("#bkL").style.cssText = $("#bkR").style.cssText = `width:${g.pw}px;height:${g.ph}px`;
+  $("#bkL").hidden = !g.two;
+  bkLeaf.style.width = g.pw + "px"; bkLeaf.style.height = g.ph + "px";
+  return g;
+}
+function bkMode(){
+  const [W, H] = bkStageSize(), two = W >= 640 && W / H > 1.05;
+  if(two !== BK.two || !BK.views.length){ BK.two = two; bkBuildViews(); BK.vi = bkViewOf(BK.p); }
+}
+async function bkShow(){
+  if(!BK.pdf) return;
+  bkMode();
+  const v = BK.views[BK.vi];
+  bkLayout(v);
+  if(v.length === 2) await Promise.all([bkPaint($("#bkL"), v[0]), bkPaint($("#bkR"), v[1])]);
+  else await bkPaint($("#bkR"), v[0]);
+  bkUi();
+  [BK.vi + 1, BK.vi - 1].forEach(k => { const w = BK.views[k]; if(!w) return; const g = bkGeom(w); bkReal(w).forEach(n => bkRender(n, g.pw).catch(()=>{})); });
+}
+function bkUi(){
+  const a = bkReal(BK.views[BK.vi] || [1]);
+  BK.p = a[0];
+  $("#bkNum").value = a.length > 1 ? a[0] + "-" + a[1] : a[0];
+  $("#bkRange").value = a[0];
+  const atStart = BK.vi <= 0, atEnd = BK.vi >= BK.views.length - 1;
+  ["#bkFirst","#bkPrev","#bkPrevS"].forEach(s => $(s).disabled = atStart);
+  ["#bkLast","#bkNext","#bkNextS"].forEach(s => $(s).disabled = atEnd);
+  store.set("bookp", a[0]);
+  bkGrid.querySelectorAll("button").forEach(b => a.includes(+b.dataset.p) ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
+}
+const bkSame = (a, b) => a.length === b.length && (a.length === 2 || bkLand(a[0]) === bkLand(b[0]));
+async function bkGoView(k, anim){
+  if(!BK.pdf || BK.busy) return;
+  bkMode();
+  k = Math.max(0, Math.min(BK.views.length - 1, k));
+  if(k === BK.vi) return;
+  const cur = BK.views[BK.vi], nxt = BK.views[k], dir = k > BK.vi ? 1 : -1;
+  if(!anim || RM.matches || BK.zoom > 1 || !bkSame(cur, nxt)){
+    BK.vi = k; await bkShow();
+    if(anim && !RM.matches && BK.zoom === 1) bkSpread.animate([{opacity:.35, transform:`translateX(${dir * 24}px)`}, {opacity:1, transform:"none"}], {duration:260, easing:"ease-out"});
+    return;
+  }
+  BK.busy = true;
+  try{
+    const fr = bkLeaf.querySelector(".bk-fr"), bk = bkLeaf.querySelector(".bk-bk"), L = $("#bkL"), R = $("#bkR");
+    const blankBack = () => { const c = bk.querySelector("canvas"); c.width = 1; c.height = 1; bk.classList.remove("blank"); };
+    let from, to, origin, left;
+    if(cur.length === 2 && dir > 0){ await Promise.all([bkPaint(fr, cur[1]), bkPaint(bk, nxt[0])]); left = BK.pw; origin = "left center"; from = 0; to = -180; await bkPaint(R, nxt[1]); }
+    else if(cur.length === 2){ await Promise.all([bkPaint(fr, cur[0]), bkPaint(bk, nxt[1])]); left = 0; origin = "right center"; from = 0; to = 180; await bkPaint(L, nxt[0]); }
+    else if(dir > 0){ await bkPaint(fr, cur[0]); blankBack(); left = 0; origin = "left center"; from = 0; to = -180; await bkPaint(R, nxt[0]); }
+    else { await bkPaint(fr, nxt[0]); blankBack(); left = 0; origin = "left center"; from = -180; to = 0; }
+    fr.classList.remove("blank");
+    bkLeaf.style.left = left + "px"; bkLeaf.style.transformOrigin = origin; bkLeaf.style.display = "block";
+    await bkLeaf.animate([{transform:`rotateY(${from}deg)`}, {transform:`rotateY(${to}deg)`}], {duration:650, easing:"cubic-bezier(.45,.05,.3,1)", fill:"forwards"}).finished;
+    BK.vi = k; await bkShow();
+  }catch(e){ BK.vi = k; await bkShow().catch(()=>{}); }
+  finally{ bkLeaf.getAnimations().forEach(a => a.cancel()); bkLeaf.style.display = "none"; BK.busy = false; }
+}
+function bkGo(p, anim){ if(!BK.pdf) return; bkMode(); p = Math.max(1, Math.min(BK.n, p|0)); return bkGoView(bkViewOf(p), anim); }
+const bkStep = d => bkGoView(BK.vi + d, true);
+async function bkLoad(){
+  if(BK.pdf) return;
+  if(!BK.loading) BK.loading = (async () => {
+    const lib = await loadPdfJs();
+    const buf = await (await fetch(BOOK.path)).arrayBuffer();
+    const pdf = await lib.getDocument({data:buf, isEvalSupported:false}).promise;
+    const n = pdf.numPages, ratios = [];
+    const pages = await Promise.all(Array.from({length:n}, (_, i) => pdf.getPage(i + 1)));
+    pages.forEach((pg, i) => { const v = pg.getViewport({scale:1}); ratios[i + 1] = v.height / v.width; });
+    BK.ratios = ratios; BK.n = n; BK.pdf = pdf;
+    $("#bkTot").textContent = "/ " + n; $("#bkRange").max = n;
+    BK.p = Math.max(1, Math.min(n, BK.p || 1)); BK.views = [];
+  })();
+  try{ await BK.loading; }catch(e){ BK.loading = null; throw e; }
+}
+async function openBook(){
+  if(!bookOpen()){ bkEl.hidden = false; document.documentElement.style.overflow = "hidden"; }
+  const msg = $("#bkMsg");
+  if(!BK.pdf){ msg.hidden = false; msg.innerHTML = "Carregant la programació…"; bkSpread.hidden = true; }
+  try{ await bkLoad(); msg.hidden = true; bkSpread.hidden = false; await bkShow(); $("#bkNextS").focus({preventScroll:true}); }
+  catch(e){ msg.hidden = false; msg.innerHTML = `<p>No s'ha pogut obrir el document aquí.<br><a href="${BOOK.path}" target="_blank" rel="noopener">Obre el PDF en una pestanya</a></p>`; }
+}
+function closeBook(nav){
+  bkEl.hidden = true; bkGrid.hidden = true; $("#bkGridB").setAttribute("aria-pressed","false");
+  document.documentElement.style.overflow = "";
+  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  if(nav !== false && location.hash === "#llibre") location.hash = "#inici";
+}
+function bkBuildGrid(){
+  if(BK.gridBuilt || !BK.pdf) return; BK.gridBuilt = true;
+  bkGrid.innerHTML = Array.from({length:BK.n}, (_, i) => `<button type="button" data-p="${i+1}" aria-label="Pàgina ${i+1}"><canvas width="1" height="1"></canvas>${i+1}</button>`).join("");
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if(!e.isIntersecting) return; io.unobserve(e.target);
+    const n = +e.target.dataset.p, cv = e.target.querySelector("canvas");
+    BK.pdf.getPage(n).then(pg => { const v1 = pg.getViewport({scale:1}), vp = pg.getViewport({scale:(cv.clientWidth || 104) * Math.min(1.5, devicePixelRatio || 1) / v1.width}); cv.width = Math.round(vp.width); cv.height = Math.round(vp.height); cv.style.aspectRatio = v1.width + " / " + v1.height; return pg.render({canvasContext:cv.getContext("2d"), viewport:vp}).promise; }).catch(()=>{});
+  }), {root:bkGrid, rootMargin:"300px"});
+  bkGrid.querySelectorAll("button").forEach(b => io.observe(b));
+  bkUi();
+}
+$("#bkGridB").onclick = () => { const on = bkGrid.hidden; bkGrid.hidden = !on; $("#bkGridB").setAttribute("aria-pressed", on); if(on){ bkBuildGrid(); const c = bkGrid.querySelector('[aria-current="page"]'); if(c) c.scrollIntoView({block:"center"}); } };
+bkGrid.onclick = e => { const b = e.target.closest("button[data-p]"); if(!b) return; bkGrid.hidden = true; $("#bkGridB").setAttribute("aria-pressed","false"); bkGo(+b.dataset.p, false); };
+$("#bkClose").onclick = () => closeBook();
+$("#bkFirst").onclick = () => bkGo(1, false);
+$("#bkLast").onclick = () => bkGo(BK.n, false);
+$("#bkPrev").onclick = $("#bkPrevS").onclick = () => bkStep(-1);
+$("#bkNext").onclick = $("#bkNextS").onclick = () => bkStep(1);
+$("#bkRange").oninput = e => bkGo(+e.target.value, false);
+$("#bkNum").onchange = e => { const n = parseInt(e.target.value, 10); if(n) bkGo(n, false); else bkUi(); };
+$("#bkZoom").onclick = () => { BK.zoom = BK.zoom > 1 ? 1 : 2; $("#bkZoom").setAttribute("aria-pressed", BK.zoom > 1); bkStage.classList.toggle("zoomed", BK.zoom > 1); bkShow(); };
+$("#bkDl").onclick = () => download(BOOK);
+if(!document.fullscreenEnabled) $("#bkFull").hidden = true;
+$("#bkFull").onclick = () => { (document.fullscreenElement ? document.exitFullscreen() : bkEl.requestFullscreen()).catch(() => toast("La pantalla completa no està disponible aquí.")); };
+bkSpread.onclick = e => { if(BK.zoom > 1) return; const r = bkSpread.getBoundingClientRect(); bkStep(e.clientX - r.left > r.width / 2 ? 1 : -1); };
+let bkX = null;
+bkStage.addEventListener("pointerdown", e => { bkX = e.pointerType === "mouse" ? null : e.clientX; });
+bkStage.addEventListener("pointerup", e => { if(bkX === null || BK.zoom > 1) return; const d = e.clientX - bkX; bkX = null; if(Math.abs(d) > 45){ e.preventDefault(); bkStep(d < 0 ? 1 : -1); } });
+addEventListener("keydown", e => {
+  if(!bookOpen() || /input/i.test(document.activeElement.tagName)) return;
+  if(e.key === "Escape"){ e.preventDefault(); if(!bkGrid.hidden){ bkGrid.hidden = true; $("#bkGridB").setAttribute("aria-pressed","false"); } else closeBook(); }
+  else if(e.key === "ArrowRight" || e.key === "PageDown"){ e.preventDefault(); bkStep(1); }
+  else if(e.key === "ArrowLeft" || e.key === "PageUp"){ e.preventDefault(); bkStep(-1); }
+  else if(e.key === "Home"){ e.preventDefault(); bkGo(1, false); }
+  else if(e.key === "End"){ e.preventDefault(); bkGo(BK.n, false); }
+}, true);
+let bkT; new ResizeObserver(() => { if(!bookOpen() || !BK.pdf) return; clearTimeout(bkT); bkT = setTimeout(() => { if(!BK.busy) bkShow(); }, 120); }).observe(bkStage);
+
+function viewCover(){
+  app.innerHTML = `<section class="cover">
+    <h1 class="vh-only">Projecte RoboSTEAM. Programació didàctica: aproximació de la Robòtica Educativa, la Programació i el Llenguatge Computacional a l'Educació Primària</h1>
+    <div class="pstage">
+    <a class="pwrap" href="#llibre" aria-label="Fes clic per fullejar la versió en PDF">
+      <img class="poster" src="img/portada.jpg" width="1240" height="1754" alt="Portada del Projecte RoboSTEAM. Programació didàctica: aproximació de la Robòtica Educativa, la Programació i el Llenguatge Computacional a l'Educació Primària. Raúl García Antolín.">
+      <span class="cue" aria-hidden="true">Fes clic per fullejar la versió en PDF</span>
+    </a>
+    <p class="sticker" role="img" aria-label="Edició en revisió. Properament RoboSTEAM 2, totalment renovada."><span class="s1">Edició en revisió</span><span class="s2">Properament</span><span class="s3">RoboSTEAM 2</span><span class="s4">totalment renovada</span></p>
+    </div>
+    <nav class="go" aria-label="Entra"><a class="pri" href="#mapa">Entra a la programació</a><a href="#materials">Materials</a><a href="#sabers">Sabers</a><a href="#projecte">El projecte</a></nav>
+  </section>`;
+  if(location.hash !== "#llibre") top0();
+}
+
+/* ---------- search ---------- */
+let IDX = [];
+function buildIndex(){
+  D.units.forEach(u => {
+    IDX.push({u, href:`#u-${u.id}`, h:`${u.nom}: ${u.sa.titol}`, x:u.sa.descripcio, t:[u.nom,u.sa.titol,u.sa.descripcio,u.tags.join(" "),u.eines.map(e=>T[e].nom).join(" "),(u.sa.sabers||[]).join(" ")].join(" ")});
+    u.sessions.forEach((s,i) => IDX.push({u, href:`#u-${u.id}-s${i+1}`, h:`Sessió ${i+1}: ${s.titol}`, x:s.dev ? s.dev.desc.join(" ") : s.materials.map(m=>m.name).join(", "), t:[s.titol, s.dev?s.dev.desc.join(" ")+" "+s.dev.objectius.join(" "):"", s.materials.map(m=>m.name).join(" ")].join(" ")}));
+    u.materials.concat(u.extra ? u.extra.materials : []).forEach(m => IDX.push({u, href:`#u-${u.id}`, h:`Material: ${m.name}`, x:KIND[m.kind], t:m.name}));
+    u.rubriques.forEach(r => IDX.push({u, href:`#u-${u.id}`, tab:"r", h:`Rúbrica: ${rname(r)}`, x:r.rows.map(x=>x.criteri).join(" · "), t:r.rows.map(x=>x.criteri+" "+x.AE).join(" ")}));
+  });
+  IDX.forEach(e => e.n = norm(e.t + " " + e.h));
+}
+function snip(text, terms){
+  const n = norm(text); let p = -1; for(const t of terms){ p = n.indexOf(t); if(p >= 0) break; }
+  let s = p > 60 ? "…" + text.slice(p - 50, p + 130) : text.slice(0, 170); if(text.length > 170) s += "…";
+  let o = esc(s); terms.forEach(t => { if(t.length > 2) o = o.replace(new RegExp("(" + t.split("").map(c => c.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("[\\u0300-\\u036f]?") + ")","gi"), "<mark>$1</mark>"); });
+  return o;
+}
+function doSearch(){
+  const q = norm($("#q").value), box = $("#results");
+  if(q.length < 2){ box.innerHTML = `<p class="hint">Busca en unitats, sessions, materials i rúbriques.</p>`; return; }
+  const ts = q.split(" "), hits = IDX.filter(e => ts.every(t => e.n.includes(t))).slice(0, 40);
+  box.innerHTML = hits.length ? hits.map(e => `<a href="${e.href}" ${e.tab?`data-tab="${e.tab}"`:""}><span class="k">${lab(e.u)} · ${esc(e.u.nom)}</span><span class="h">${esc(e.h)}</span><span class="x">${snip(e.x || e.t, ts)}</span></a>`).join("") : `<p class="hint">Cap resultat per a «${esc($("#q").value)}».</p>`;
+}
+const sd = $("#search");
+const openS = () => { if(!sd.open){ sd.showModal(); $("#q").select(); doSearch(); } };
+$("#openSearch").onclick = openS; $("#closeSearch").onclick = () => sd.close(); $("#q").oninput = doSearch;
+$("#results").onclick = e => { const a = e.target.closest("a"); if(!a) return; TAB = a.dataset.tab || "s"; store.set("tab", TAB); sd.close(); };
+addEventListener("keydown", e => { if(e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)){ e.preventDefault(); openS(); } });
+
+if(window.ROBO) init(window.ROBO);
+else fetch("data.json").then(r => r.json()).then(init).catch(() => { app.innerHTML = `<p class="empty">No s'han pogut carregar les dades. Torna a carregar la pàgina.</p>`; });
+})();
+</script>
+
+</body></html>
