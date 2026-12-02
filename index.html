@@ -61,10 +61,15 @@ main.is-cover{background:none; border:0; padding:0}
 /* adhesiu promocional */
 .cover{--pw:min(100%, 760px, max(300px, calc((100svh - 200px) * 1240 / 1754)))}
 .pstage{position:relative; width:var(--pw)}
+.pbox{position:relative; width:100%; container-type:inline-size}
+.cc{position:absolute; left:50%; bottom:1.4%; transform:translateX(-50%); width:84%; display:flex; align-items:center; gap:2.4cqw; padding:1.4cqw 2.4cqw; background:rgba(255,255,255,.94); border:1px solid rgba(7,88,172,.35); border-radius:1.2cqw; color:#14243b; text-decoration:none; font-size:max(9px, 2.05cqw); line-height:1.3; box-shadow:0 2px 8px rgba(7,40,90,.18)}
+.cc img{width:17cqw; min-width:56px; height:auto; flex:none}
+.cc span{min-width:0}
+.cc:hover{background:#fff; border-color:var(--frame)}
 .pwrap{position:relative; display:block; width:100%; container-type:inline-size; text-decoration:none; cursor:zoom-in; border-radius:4px}
 .pwrap .poster{width:100%; transition:transform .25s ease, box-shadow .25s ease}
 .pwrap:hover .poster, .pwrap:focus-visible .poster{transform:translateY(-4px); box-shadow:0 4px 10px rgba(7,40,90,.2), 0 30px 60px rgba(7,40,90,.34)}
-.pwrap .cue{position:absolute; left:50%; bottom:13%; transform:translate(-50%,6px); background:var(--frame); color:#fff; font-weight:700; font-size:.92rem; padding:8px 14px; border-radius:999px; white-space:nowrap; opacity:0; transition:opacity .2s, transform .2s; pointer-events:none; box-shadow:0 6px 16px rgba(7,40,90,.35)}
+.pwrap .cue{position:absolute; left:50%; bottom:16%; transform:translate(-50%,6px); background:var(--frame); color:#fff; font-weight:700; font-size:.92rem; padding:8px 14px; border-radius:999px; white-space:nowrap; opacity:0; transition:opacity .2s, transform .2s; pointer-events:none; box-shadow:0 6px 16px rgba(7,40,90,.35)}
 .pwrap:hover .cue, .pwrap:focus-visible .cue{opacity:1; transform:translate(-50%,0)}
 @media (hover:none){ .pwrap .cue{opacity:1; transform:translate(-50%,0); font-size:.82rem; padding:6px 12px} }
 .sticker{position:absolute; top:24%; left:calc(100% + 34px); width:clamp(170px, calc((100vw - var(--pw)) / 2 - 70px), 290px); aspect-ratio:1; border-radius:50%; container-type:inline-size; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:2.6cqw; padding:0; color:#0b2e5c; font-family:var(--display); line-height:1; transform:rotate(11deg);
@@ -881,10 +886,13 @@ function viewCover(){
   app.innerHTML = `<section class="cover">
     <h1 class="vh-only">Projecte RoboSTEAM. Programació didàctica: aproximació de la Robòtica Educativa, la Programació i el Llenguatge Computacional a l'Educació Primària</h1>
     <div class="pstage">
+    <div class="pbox">
     <a class="pwrap" href="#llibre" aria-label="Fes clic per fullejar la versió en PDF">
       <img class="poster" src="img/portada.jpg" width="1240" height="1754" alt="Portada del Projecte RoboSTEAM. Programació didàctica: aproximació de la Robòtica Educativa, la Programació i el Llenguatge Computacional a l'Educació Primària. Raúl García Antolín.">
       <span class="cue" aria-hidden="true">Fes clic per fullejar la versió en PDF</span>
     </a>
+    <a class="cc" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="license noopener"><img src="img/cc-by-nc-sa.png" alt="Llicència Creative Commons BY-NC-SA" width="300" height="105"><span><i>Projecte RoboSTEAM</i> de <b>Raúl García Antolín</b> està subjecte a una llicència Creative Commons CC BY-NC-SA 4.0.</span></a>
+    </div>
     <p class="sticker" role="img" aria-label="Edició en revisió. Properament RoboSTEAM 2, totalment renovada."><span class="s1">Edició en revisió</span><span class="s2">Properament</span><span class="s3">RoboSTEAM 2</span><span class="s4">totalment renovada</span></p>
     </div>
     <nav class="go" aria-label="Entra"><a class="pri" href="#mapa">Entra a la programació</a><a href="#materials">Materials</a><a href="#sabers">Sabers</a><a href="#projecte">El projecte</a></nav>
